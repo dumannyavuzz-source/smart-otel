@@ -3,7 +3,7 @@
 > **Hazırlayan:** Orkestratör · **Tarih:** 2026-09-21 · **Kimin için:** Genel Müdür
 > Canlıya çıkış adımları ayrı bir belgededir: `docs/deployment-checklist.md`.
 > Buradaki liste "sistem gerçekten çalışıyor mu?" sorusunu **elle** yanıtlamak içindir.
-> Uygulamanın kendi otomatik testleri ayrıca vardır: `cd app && npm test` (171 test · 2026-10-23).
+> Uygulamanın kendi otomatik testleri ayrıca vardır: `cd app && npm test` (19 dosya · 180 test · 2026-10-24).
 
 ---
 

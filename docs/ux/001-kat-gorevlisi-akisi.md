@@ -63,7 +63,7 @@ Ne oldu? ──▶ [🔧 Bir şey bozuk | 🐜 Böcek var] ──▶ Tek ekran:
 
 - Kamera, telefonun kendi kamera uygulamasıdır (galeri yok, düzenleme yok). Fotoğraf telefonda küçültülür (en uzun kenar 1280 px, JPEG; ~200–600 KB).
 - Gönder'e basınca fotoğraf + kayıt **tek seferde** telefona yazılır; ekran anında tepki verir ve "📱 Telefona kaydedildi" der. İnternet beklenmez. "✓ Sunucuda tamamlandı" ancak sunucudaki kayıt kişi + otel + içerikle eşleşince görünür; sunucu kabul etmezse kayıt silinmez, nedeniyle **Kayıtlarım**'da saklanır (Genel Müdür kararı, 2026-10-23 · karar 028 — eski kural "ekran anında ✓ der" idi).
-- Postacı: **önce fotoğraf, sonra kayıt**. Yüklenen fotoğraf telefondan silinir. Yarım kalan yükleme tekrar denenir; aynı fotoğraf sunucuya iki kez gitmez.
+- Postacı: **önce fotoğraf, sonra kayıt**. Yüklenen fotoğrafın telefondaki kopyası, asıl kayıt sunucuda doğrulanana kadar korunur; kayıt reddedilir ya da doğrulanamazsa fotoğraf telefonda saklanır (karar 028 · 2026-10-24 — eski kural "yüklenen fotoğraf telefondan silinir" idi). Yarım kalan yükleme tekrar denenir; aynı fotoğraf sunucuya iki kez gitmez.
 - Tepside 50 fotoğraf birikirse ekran "Bekleyen fotoğraf çok. İnternete bağlanın." der; sorun yine fotoğrafsız bildirilebilir.
 - Gönder'e çift dokunma ikinci kayıt oluşturmaz (tüm gönderme butonlarında). Fotoğraf hazırlanırken Gönder kilitlidir.
 
