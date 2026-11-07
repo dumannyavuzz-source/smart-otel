@@ -268,7 +268,7 @@ export async function uyelikleriSor(id: string): Promise<UyelikCevabi> {
 }
 
 // Telefondaki son bilinen üyelikler — yalnızca aynı kişinin. Başka kişinin önbelleği hiç okunmaz.
-function telefondakiUyelikler(id: string): Uyelik[] | null {
+export function telefondakiUyelikler(id: string): Uyelik[] | null {
   try {
     const kayit = JSON.parse(oku(PROFIL_ANAHTARI) ?? 'null') as { id: string; uyelikler: Uyelik[] } | null;
     if (kayit?.id === id && Array.isArray(kayit.uyelikler)) return kayit.uyelikler;

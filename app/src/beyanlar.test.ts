@@ -1,10 +1,11 @@
 // Beyanlar: önce telefona yazılır; içerik veritabanının beklediği biçimde olmalı.
-import { beforeEach, describe, expect, it } from 'vitest';
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { telefonDeposu, type Oda } from './telefonDeposu';
 import { kayitDeposu } from './kayitDeposu';
 import { SORUN_TURLERI, bekleyenFotografSayisi, eksikVarBeyani, odaHazirBeyani, sorunAciklamasi, sorunBildirBeyani } from './beyanlar';
 import { odayiBul } from './odalar';
 import { aktifKullaniciyiAyarla } from './kullanici';
+import { bellekDeposu } from './testYardimcilari/sahteBeyin';
 
 const ODA: Oda = { id: 'oda-1', hotel_id: 'otel-1', number: '204', floor: '2', staff_code: 'a'.repeat(32) };
 
@@ -115,6 +116,13 @@ describe('Beyanlar', () => {
 });
 
 describe('Oda arama', () => {
+  // Oda yalnızca kişinin üye olduğu otelde verilir: gerçek oturumda bu önbellek hep vardır.
+  beforeEach(() => {
+    vi.stubGlobal('localStorage', bellekDeposu());
+    localStorage.setItem('smartotel.uyelikler', JSON.stringify({ id: 'ayse', uyelikler: [{ hotel_id: 'otel-1' }] }));
+  });
+  afterEach(() => vi.unstubAllGlobals());
+
   it('oda telefondaysa uzağa sormaz (offline çalışır)', async () => {
     await telefonDeposu.odalar.put(ODA);
     let uzagaSoruldu = false;
