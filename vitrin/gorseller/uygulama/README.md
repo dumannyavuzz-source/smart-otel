@@ -1,7 +1,12 @@
 # Ürün ekran görselleri
 
-31 Ekim 2026: boş bloklar yerine, mevcut 97ade25 uygulama bileşenleri yerel ortamda örnek verilerle görüntülendi. Supabase bağlantısı ve gerçek oturum kullanılmadı. Panelin veri kaynağı yalnız yerel örneklerle değiştirildi; uygulama kaynakları değiştirilmedi.
+8 Aralık 2026: dört görsel, sitenin sattığı uygulamanın (otel-backend, panel.oteldijital.com) gerçek ekranlarından alındı. Uygulama bilgisayarda, kurulumun oluşturduğu örnek otelle ("Deniz Otel") çalıştırıldı; canlı sunucu ve gerçek müşteri verisi kullanılmadı.
 
-Dört JPEG dosyası: kat-gorevlisi, kumanda, is-emri, teslim. 390×844 telefon görünümünde alındı; kaydedilen görseller 390×843 veya 375×811 ve HTML ölçüleri gerçek dosyalarla eşleşir. Teslim görselinde 10 Kg onaya karşı 7,5 Kg giriş ve kanıt uyarısı gösterilir; bir teslim gönderilmemiştir. Kumanda mevcut mobil paneldir; gelecekteki geniş ekran tasarımı değildir.
+| Dosya | Ekran | Kim |
+|---|---|---|
+| `kat-gorevlisi.jpg` | Görevlerim: oda kartı, Başla · Yapılamadı · Arıza bildir | Kat görevlisi |
+| `kumanda.jpg` | Ana Sayfa: hazır / temizlik bekleyen oda, açık teknik servis, oda durumu | Yönetici |
+| `is-emri.jpg` | İş Emirleri: acil klima arızası, kalan süre, Üstlen | Teknik servis |
+| `teslim.jpg` | İş Emirleri: kat görevlisinin depo malzeme talebi | Depo sorumlusu |
 
-HTML, eski boş AVIF/WebP kaynaklarını artık kullanmaz. Eski dosyalar geçmiş kayıtlar için depoda bırakılmıştır. Görsellerdeki otel, kişi, oda ve işler örnektir. Yeni ekranlar eklenirse gerçek kullanıcı bilgisi kullanılmamalıdır.
+390×843 telefon görünümünde, 2 kat çözünürlükte (780×1686) alındı; HTML ölçüleri 390×843'tür. Yalnız geliştirme ortamına özgü "ortak parola" uyarı şeridi görüntüden çıkarıldı. Görsellerdeki otel, kişi, oda ve işler örnektir. Yeni ekran eklenirse gerçek kullanıcı bilgisi kullanılmaz.

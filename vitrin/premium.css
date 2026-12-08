@@ -143,3 +143,8 @@
   #ekranlar:not(.urun-vitrini) .ekran-kart { padding: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* İletişim: formun yerine gelen doğrudan ulaşım düğmeleri (2026-12-08) */
+.iletisim-dugmeler h3 { margin: 8px 0 8px; }
+.iletisim-dugmeler p { margin: 0 0 12px; }
+.iletisim-dugmeler .dugme { display: flex; width: 100%; justify-content: center; text-align: center; }
