@@ -1,3 +1,5 @@
+> **8 Aralık 2026 — site yeni uygulamaya bağlandı:** Site artık panel.oteldijital.com'daki uygulamayı (otel-backend) tanıtır. "Giriş Yap" düğmeleri `https://panel.oteldijital.com/login` adresine, "Ücretsiz Deneme İsteyin" düğmeleri `/iletisim` sayfasına gider (kendi kendine kayıt gelene kadar deneme davet koduyla elle açılır). app.oteldijital.com eski bir uygulamadır; siteden ona bağlantı verilmez. Fiyatlar henüz açıklanmadığı için fiyat sayfasında rakam ve paket yoktur. İletişim formu kaldırıldı; yerine Ara / WhatsApp / E-posta düğmeleri kondu (0530 451 58 16 · info@oteldijital.com). Ekran görüntüleri yeni uygulamadan alındı (gorseller/uygulama/README.md). Uygulamada olmayan özellik anlatılmaz.
+>
 > **31 Ekim 2026 — tek ürün düzenlemesi:** Tanıtım sitesi yalnız OtelDijital operasyon yazılımını sunar. Dijital Vitrin ve Teknolojik Altyapı hizmet sayfaları, menüleri ve teklif metinleri kaldırıldı. Eski adresler /ic-operasyon sayfasına yönlendirilir.
 >
 > Dört boş blok yerine mevcut uygulama bileşenlerinden, yalnız yerel örnek verilerle alınan JPEG ekran görüntüleri kullanılır. Görseller /gorseller/uygulama altında; paylaşım kartı /paylasim.jpg adresindedir. HTML artık eski boş AVIF/WebP dosyalarını seçmez. Ayrıntılar ilgili görsel klasörünün README dosyasında.
@@ -9,7 +11,7 @@
 # vitrin/ — OtelDijital Tanıtım Sayfaları
 
 Dışarıya bakan **altı sayfa**: ürünü ve hizmetleri anlatır. Birincil çağrı sitenin her yerinde aynı cümledir:
-**"30 Gün Ücretsiz Dene"** (denetim · Madde 7 · `docs/decisions/015-cta-birligi.md`).
+**"Ücretsiz Deneme İsteyin"** (2026-12-08; önceki "30 Gün Ücretsiz Dene" · `docs/decisions/015-cta-birligi.md`).
 Görsel dili "Sakin Lüks — Aydınlık Premium"dur (`DESIGN_SYSTEM.md`).
 Personel yazılımı (`app/`) ile **hiçbir ortak kodu yoktur**; bilerek böyledir.
 
@@ -170,7 +172,7 @@ eklenmedi). Boru hattı vitrin sayfasıyla denendi: 780×1688, 62 KB.
   ürün ekranının küçültülmüş resmidir. Yeni renk ya da boyut eklenirken bu tabanlar korunur.
 - Betikler `defer` ile yüklenir; sayfa metni betikleri beklemez.
 - **Menü telefonda açılır kutudur** (denetim · Madde 6 · `docs/decisions/014-mobil-menu.md`).
-  Üst çubuk tek satır: marka · menü düğmesi · "30 Gün Ücretsiz Dene". Düğmeye dokununca beş sayfa listelenir.
+  Üst çubuk tek satır: marka · menü düğmesi · "Ücretsiz Deneme İsteyin". Düğmeye dokununca beş sayfa listelenir.
   Yapı `<details>`/`<summary>` üzerine kuruludur: klavye ve ekran okuyucu desteği tarayıcıdan gelir.
   **Betik yüklenmezse liste açık gelir** (HTML'de `open` yazar), yani hiçbir sayfa erişilmez kalmaz.
   Bütün sayfalar alt bölümde de listelenir.
@@ -195,7 +197,8 @@ ortam değişkenleri `SUPABASE_URL` ve `SUPABASE_ANON_KEY` (`docs/deployment-che
 |---|---|
 | `oteldijital.com` | Ana sayfa (iç operasyon) |
 | `oteldijital.com/dijital-vitrin` · `/teknolojik-altyapi` · `/fiyatlandirma` · `/iletisim` | Diğer dört sayfa |
-| `app.oteldijital.com` | Personel yazılımı (`app/`). Vitrindeki bütün giriş ve deneme düğmeleri doğrudan bu adrese gider |
+| `panel.oteldijital.com` | Personel uygulaması (otel-backend, ayrı depo). Vitrindeki "Giriş Yap" düğmeleri `/login` sayfasına gider |
+| `app.oteldijital.com` | Eski uygulama (`app/`). Siteden bağlantı verilmez (2026-12-08) |
 
 > **`vercel.json` dosyasına ASLA yorum yazılmaz.** JSON'da yorum yoktur; yaygın `"//": "..."` hilesi de burada
 > çalışmaz. Vercel dosyayı katı bir şemaya göre doğrular ve tanımadığı her anahtarda dağıtımı durdurur:
@@ -214,15 +217,12 @@ eğik çizgi konmaz, böylece aynı sayfanın iki adresi olmaz. Bilgisayarda
 (Genel Müdür kararı, 2026-09-21 · `docs/decisions/008`).
 
 Alan adları Genel Müdür tarafından onaylandı (2026-09-16). Sayfalardaki bağlantılar:
-Uygulamaya (`https://app.oteldijital.com`) her sayfanın üst çubuğundaki düğme ile ana sayfa, fiyat sayfası
-ve kapanışlardaki "30 Gün Ücretsiz Dene" düğmeleri gider; "Giriş Yap" (üst çubuk ve alt bölüm)
-de aynı adrese (2026-10-03: eski `/giris` ve `/kayit` yolları 404 veriyordu); Kurumsal plandaki "Görüşme ayarla" ve iletişim sayfasındaki adres
-`mailto:merhaba@oteldijital.com`'a gider. Bu posta kutusunun canlıya çıkmadan çalıştığı doğrulanmalıdır.
+2026-12-08'den beri: "Giriş Yap" (üst çubuk ve alt bölüm) `https://panel.oteldijital.com/login` adresine, "Ücretsiz Deneme İsteyin" ve "Teklif/Bilgi" düğmeleri `/iletisim` sayfasına gider. E-posta adresi `info@oteldijital.com`'dur.
 
 **İletişim artık tek kanal değil** (denetim · Madde 2 · `docs/decisions/010`): on iki sayfanın alt
-bölümünde kurumsal künye (ticari ünvan · telefon · şehir · vergi dairesi) görünür, `/iletisim`
-sayfasında ayrıca WhatsApp, çalışma saatleri ve yanıt süresi yazar. Telefon bağlantısı boşluksuz
-yazılır (`tel:+908501234567`), WhatsApp adresinde `+` ve boşluk yoktur (`wa.me/905551234567`).
+bölümünde kurumsal künye (ticari ünvan · telefon · şehir) görünür; `/iletisim` sayfasında Ara, WhatsApp ve
+E-posta düğmeleri vardır. Telefon bağlantısı boşluksuz yazılır (`tel:+905304515816`), WhatsApp
+adresinde `+` ve boşluk yoktur (`wa.me/905304515816`). Vergi dairesi satırı yer tutucuydu, kaldırıldı.
 Künye bloğu on iki dosyada birebir aynıdır: biri değişirse hepsi değişmelidir.
 
 **Ziyaretçi ölçümü açıktır** (denetim · Madde 5 · `docs/decisions/013`): her sayfanın sonunda iki

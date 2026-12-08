@@ -59,8 +59,8 @@
         "@type": "Organization",
         "name": "OtelDijital",
         "url": "https://www.oteldijital.com/",
-        "email": "merhaba@oteldijital.com",
-        "telephone": "+908501234567",
+        "email": "info@oteldijital.com",
+        "telephone": "+905304515816",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Kayseri",
@@ -76,13 +76,8 @@
 
 <!-- ===================================================================
      İLETİŞİM SAYFASI (Genel Müdür kararı, 2026-09-21 · docs/decisions/008-vitrin-sayfa-mimarisi.md)
-     Sitedeki TEK form buradadır: diğer sayfalardaki "Bilgi Al" ve "Teknik Destek Al" düğmeleri
-     bu sayfaya gelir. Form ikinci bir yere kopyalanmaz; kopyalanırsa iki yerde bakım gerekir.
-
-     "Gönder" mesajı Ortak Beyin'e (Supabase · iletisim_formu tablosu) yazar; sayfa yenilenmez,
-     alanlar kaybolur ve yerini onay ekranı alır (etkilesim.js · 4). Ziyaretçi anahtarı yalnızca
-     yazabilir, okuyamaz (docs/security/007-iletisim-formu.md). Anahtar ayarlar.js'den gelir;
-     o dosya git'te yoktur, dağıtımda üretilir (ayarlar-uret.sh).
+     2026-12-08: Form kaldırıldı (eski veritabanına yazıyordu). Sayfa telefon, WhatsApp ve
+     e-posta düğmeleri verir; diğer sayfalardaki deneme ve bilgi düğmeleri buraya gelir.
      =================================================================== -->
 <a class="atla" href="#icerik">İçeriğe atla</a>
 
@@ -110,8 +105,8 @@
       </nav>
     </details>
     <div class="ust-eylem">
-      <a class="ust-giris" href="https://app.oteldijital.com">Giriş Yap</a>
-      <a class="dugme dugme--ince" href="https://app.oteldijital.com"><span class="dugme-yazi"><span class="dugme-onek">30 Gün</span> Ücretsiz Dene</span></a>
+      <a class="ust-giris" href="https://panel.oteldijital.com/login">Giriş Yap</a>
+      <a class="dugme dugme--ince" href="/iletisim"><span class="dugme-yazi"><span class="dugme-onek">Ücretsiz</span> Deneme İsteyin</span></a>
     </div>
   </div>
 </header>
@@ -122,26 +117,26 @@
   <section class="sayfa-kahraman-alan">
     <div class="kolon sayfa-kahraman">
       <p class="etiket">İletişim</p>
-      <h1>Bilgi almak için <span class="vurgu">yazın.</span></h1>
+      <h1>Deneme ve bilgi için <span class="vurgu">ulaşın.</span></h1>
       <p class="giris">
-        OtelDijital operasyon yazılımı hakkında bilgi veya destek almak için bize yazın. Üyelik gerekmez.
+        Ücretsiz deneme istemek, bilgi ya da destek almak için arayın, WhatsApp'tan ya da e-postayla yazın.
       </p>
     </div>
   </section>
 
-  <!-- ===================== FORM (zeytin blok) ===================== -->
-  <section class="kolon iletisim-alan" id="form">
+  <!-- ===================== ULAŞIM (zeytin blok) ===================== -->
+  <section class="kolon iletisim-alan" id="ulasim">
     <div class="iletisim">
       <div class="iletisim-yazi">
-        <p class="etiket">Mesaj bırakın</p>
+        <p class="etiket">Bize ulaşın</p>
         <h2>Ne olacağını baştan söyleyelim.</h2>
         <p>
-          Mesajınız bize ulaşır, aynı gün içinde okunur. Önce otelinizi dinleriz;
+          Arayın ya da yazın. Önce otelinizi dinleriz;
           sonra ne gerektiğini — ve neyin gerekmediğini — açıkça söyleriz.
         </p>
         <p class="iletisim-posta">
           Doğrudan yazmak isterseniz:<br />
-          <a href="mailto:merhaba@oteldijital.com">merhaba@oteldijital.com</a>
+          <a href="mailto:info@oteldijital.com">info@oteldijital.com</a>
         </p>
 
         <!-- ===== ULAŞIM BİLGİLERİ (denetim · Madde 2) =====
@@ -151,89 +146,30 @@
         <dl class="ulasim">
           <div class="ulasim-satir">
             <dt>Telefon</dt>
-            <dd><a href="tel:+908501234567">+90 850 123 45 67</a></dd>
+            <dd><a href="tel:+905304515816">0530 451 58 16</a></dd>
           </div>
           <div class="ulasim-satir">
             <dt>WhatsApp</dt>
-            <dd><a href="https://wa.me/905551234567" rel="noopener">+90 555 123 45 67</a></dd>
-          </div>
-          <div class="ulasim-satir">
-            <dt>Çalışma saatleri</dt>
-            <dd>Hafta içi 09.00–18.00</dd>
+            <dd><a href="https://wa.me/905304515816" rel="noopener">0530 451 58 16</a></dd>
           </div>
           <div class="ulasim-satir">
             <dt>Şehir</dt>
             <dd>Kayseri, Türkiye</dd>
           </div>
-          <div class="ulasim-satir">
-            <dt>Yanıt süresi</dt>
-            <dd>Mesajınız aynı gün içinde yanıtlanır</dd>
-          </div>
         </dl>
       </div>
 
       <div class="form-kutu">
-      <form class="form" method="post">
-        <p class="form-zorunlu">Sonunda <strong>(isteğe bağlı)</strong> yazmayan alanların hepsi doldurulmalıdır.</p>
-        <div class="alan">
-          <label for="f-ad">Ad Soyad</label>
-          <input id="f-ad" name="ad_soyad" type="text" autocomplete="name" required minlength="2" maxlength="80" />
-        </div>
-        <div class="alan">
-          <label for="f-otel">Otel Adı <small>(isteğe bağlı)</small></label>
-          <input id="f-otel" name="otel_adi" type="text" autocomplete="organization" maxlength="80" />
-        </div>
-        <div class="alan">
-          <label for="f-tel">Telefon</label>
-          <input id="f-tel" name="telefon" type="tel" autocomplete="tel" inputmode="tel" required minlength="6" maxlength="24" />
-        </div>
-        <div class="alan">
-          <label for="f-posta">E-posta</label>
-          <input id="f-posta" name="eposta" type="email" autocomplete="email" required maxlength="120" pattern="[^@\s]+@[^@\s]+\.[^@\s]+" title="ad@alan.com biçiminde bir e-posta adresi" />
-        </div>
-        <div class="alan alan--tam">
-          <p>OtelDijital hakkında bilgi veya destek için bize yazın.</p>
-          <input type="hidden" name="konu" value="Diğer" />
-        </div>
-        <div class="alan alan--tam">
-          <label for="f-mesaj">Mesaj <small>(isteğe bağlı)</small></label>
-          <textarea id="f-mesaj" name="mesaj" rows="4" maxlength="2000"></textarea>
-        </div>
-        <!-- Tuzak alan: insan görmez, bot doldurur. Doluysa hiçbir şey gönderilmez.
-             Adı bilerek adres/web sitesi çağrıştırmaz: tarayıcının otomatik doldurması gerçek
-             ziyaretçinin alanını doldurup mesajını sessizce yutmasın. -->
-        <div class="tuzak" aria-hidden="true">
-          <label for="f-bos">Bu alanı boş bırakın</label>
-          <input id="f-bos" name="bos_birakin" type="text" tabindex="-1" autocomplete="off" />
-        </div>
-        <!-- KVKK onayı AÇIK EYLEMLE alınır (denetim · Madde 13). Eskiden "formu göndererek kabul
-             etmiş olursunuz" yazıyordu; bu zımni onaydı ve kaldırıldı. Kutu işaretlenmeden form
-             gönderilmez; üstelik veritabanı da onaysız satırı kabul etmez, yani kural yalnızca
-             tarayıcıda değil sunucuda da durur.
-             Ticari ileti (pazarlama e-postası) izni burada İSTENMEZ: bugün öyle bir e-posta
-             göndermiyoruz. Gerekirse ayrı ve isteğe bağlı bir kutu olur; bu kutuyla birleştirilmez.
-             Bağlantı 2026-09-22'den beri YAZILMIŞ metne gider (/kvkk): formda alınan altı alanı,
-             adres özetini ve 12 aylık saklama süresini tek tek sayar. Form değişirse metin de değişir. -->
-        <div class="alan alan--tam onay">
-          <input id="f-kvkk" name="kvkk_onay" type="checkbox" required />
-          <label for="f-kvkk"><a href="/kvkk">KVKK Aydınlatma Metni</a>'ni okudum; iletişim bilgilerimin bu kapsamda işlenmesini kabul ediyorum.</label>
-        </div>
-        <div class="alan alan--tam form-alt">
-          <button type="submit" class="dugme dugme--dev">Gönder</button>
-        </div>
-        <p class="form-durum" role="alert" hidden>
-          Mesaj gönderilemedi. Lütfen tekrar deneyin ya da merhaba@oteldijital.com adresine yazın.
-        </p>
-        <noscript>
-          <p class="form-durum">Formu göndermek için tarayıcınızda betik açık olmalı; ya da doğrudan merhaba@oteldijital.com adresine yazın.</p>
-        </noscript>
-      </form>
-
-      <!-- Onay ekranı: form gönderilince alanların yerini alır -->
-      <div class="form-basari" role="status" aria-live="polite" hidden>
-        <span class="form-basari-ikon" aria-hidden="true">✓</span>
-        <h3>Mesajınız başarıyla alındı.</h3>
-        <p>En kısa sürede sizinle iletişime geçeceğiz.</p>
+      <!-- 2026-12-08: Eski form mesajları eski uygulamanın veritabanına (Supabase) yazıyordu.
+           Form kaldırıldı; yerine doğrudan ulaşan üç düğme kondu. Form geri
+           gelirse KVKK metni de birlikte güncellenir. -->
+      <div class="iletisim-dugmeler">
+        <p class="etiket">Ücretsiz deneme ve bilgi</p>
+        <h3>Otelinizin adını ve oda sayısını yazmanız yeterli.</h3>
+        <p>Size bir davet kodu iletir, otelinizi birlikte açarız.</p>
+        <p><a class="dugme dugme--dev" href="tel:+905304515816">Ara: 0530 451 58 16</a></p>
+        <p><a class="dugme dugme--sessiz" href="https://wa.me/905304515816" rel="noopener">WhatsApp'tan yazın</a></p>
+        <p><a class="dugme dugme--sessiz" href="mailto:info@oteldijital.com">E-posta gönderin</a></p>
       </div>
       </div>
     </div>
@@ -250,14 +186,14 @@
         <span class="hizmet-no">01</span>
         <div>
           <h3><a class="baglanti" href="/ic-operasyon">OtelDijital</a></h3>
-          <p>Kat hizmetleri, arıza iş emirleri, depo, fire, görev ve raporlama — operasyon merkezinin kendisi.</p>
+          <p>Kat hizmetleri, arıza iş emirleri, depo talebi, satın alma ve raporlama — operasyon merkezinin kendisi.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">02</span>
         <div>
           <h3><a class="baglanti" href="/fiyatlandirma">Fiyatlandırma</a></h3>
-          <p>OtelDijital paketlerini oda sayınıza göre karşılaştırın.</p>
+          <p>Fiyatlar yakında açıklanıyor; o zamana kadar ücretsiz deneme.</p>
         </div>
       </li>
     </ul>
@@ -289,9 +225,9 @@
         <div class="alt-grup">
           <span class="alt-baslik">Hızlı erişim</span>
           <nav class="alt-baglantilar" aria-label="Hızlı erişim">
-            <a href="https://app.oteldijital.com">Giriş Yap</a>
-            <a href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-            <a href="mailto:merhaba@oteldijital.com">merhaba@oteldijital.com</a>
+            <a href="https://panel.oteldijital.com/login">Giriş Yap</a>
+            <a href="/iletisim">Ücretsiz Deneme İsteyin</a>
+            <a href="mailto:info@oteldijital.com">info@oteldijital.com</a>
           </nav>
         </div>
       </div>
@@ -300,15 +236,13 @@
          Dış denetim: sitede telefon, adres ve tüzel kişilik bilgisi yok; bu en ciddi güven açığı.
          Değerler Genel Müdür'den 2026-09-22'de geldi ve blok açıldı (docs/decisions/010).
          Aynı blok on iki sayfada birebir aynıdır: biri değişirse hepsi değişmelidir.
-         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+908501234567) — telefon uygulaması böyle bekler. -->
+         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+905304515816) — telefon uygulaması böyle bekler. -->
     <div class="kunye">
       <p class="kunye-ad">OtelDijital Yazılım Teknolojileri A.Ş.</p>
       <p class="kunye-satir">
-        <a class="kunye-tel" href="tel:+908501234567">+90 850 123 45 67</a>
+        <a class="kunye-tel" href="tel:+905304515816">0530 451 58 16</a>
         <span class="kunye-ayrac" aria-hidden="true">·</span>
         <span>Kayseri, Türkiye</span>
-        <span class="kunye-ayrac" aria-hidden="true">·</span>
-        <span>Kayseri VD · 1234567890</span>
       </p>
     </div>
 

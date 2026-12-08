@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>Fiyatlandırma | OtelDijital</title>
-<meta name="description" content="Oda sayısı kadar ödeyin. Kurulum ücreti yok, donanım yok, kontrat yok. 30 gün boyunca tüm özellikler açık; beğenmezseniz tek tıkla bırakırsınız." />
+<meta name="description" content="Fiyatlar yakında açıklanıyor. O zamana kadar OtelDijital’i otelinizde ücretsiz deneyin: kredi kartı istenmez, taahhüt yoktur." />
 
 <link rel="canonical" href="https://www.oteldijital.com/fiyatlandirma" />
 <meta name="robots" content="index, follow" />
@@ -17,14 +17,14 @@
 <meta property="og:site_name" content="OtelDijital" />
 <meta property="og:url" content="https://www.oteldijital.com/fiyatlandirma" />
 <meta property="og:title" content="Fiyatlandırma | OtelDijital" />
-<meta property="og:description" content="Oda sayısı kadar ödeyin. Kurulum ücreti yok, donanım yok, kontrat yok. 30 gün boyunca tüm özellikler açık." />
+<meta property="og:description" content="Fiyatlar yakında açıklanıyor. O zamana kadar OtelDijital’i otelinizde ücretsiz deneyin: kredi kartı istenmez, taahhüt yoktur." />
 <meta property="og:image" content="https://www.oteldijital.com/paylasim.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta property="og:image:alt" content="OtelDijital — otel operasyon merkezi" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Fiyatlandırma | OtelDijital" />
-<meta name="twitter:description" content="Oda sayısı kadar ödeyin. Kurulum ücreti yok, donanım yok, kontrat yok. 30 gün boyunca tüm özellikler açık." />
+<meta name="twitter:description" content="Fiyatlar yakında açıklanıyor. O zamana kadar OtelDijital’i otelinizde ücretsiz deneyin: kredi kartı istenmez, taahhüt yoktur." />
 <meta name="twitter:image" content="https://www.oteldijital.com/paylasim.jpg" />
 
 <!-- Yazı tipleri kendi alan adımızdan gelir; üçüncü parti istek yoktur (denetim · Madde 12).
@@ -37,13 +37,10 @@
 <link rel="stylesheet" href="premium.css" />
 
 <!-- Yapılandırılmış veri (denetim · Madde 8b · docs/decisions/016-host-birligi-ve-yapilandirilmis-veri.md)
-     TEK KURAL: yalnızca sayfada GERÇEKTEN GÖRÜNEN bilgi işaretlenir. Burada üç şey var ve üçü de
-     ekranda yazılı: yol izi, üç ücretli paket ve dört sık sorulan soru.
-
-     Kurumsal paket bilerek dışarıda: fiyatı "Özel teklif"tir, sayısal bir bedeli yoktur.
-     Fiyatsız bir Offer yazmak arama motoruna yanlış bilgi vermek olurdu.
-
-     Fiyatlar app/src/paketler.ts ile birebir aynı olmak zorundadır; biri değişirse burası da değişir. -->
+     TEK KURAL: yalnızca sayfada GERÇEKTEN GÖRÜNEN bilgi işaretlenir.
+     Fiyatlar henüz açıklanmadığı için (2026-12-08) Product/Offer bilerek YOK: fiyatsız ya da
+     uydurma fiyatlı bir teklif yazmak arama motoruna yanlış bilgi vermek olurdu.
+     Fiyat açıklanınca paketler hem sayfaya hem buraya birlikte eklenir. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -56,84 +53,27 @@
       ]
     },
     {
-      "@type": "Product",
-      "name": "OtelDijital İç Operasyon",
-      "description": "Otelin iç operasyonunu tek merkezde toplayan abonelik: kat hizmetleri, arıza iş emirleri, depo ve fire takibi, görevler ve raporlar.",
-      "brand": { "@type": "Brand", "name": "OtelDijital" },
-      "url": "https://www.oteldijital.com/fiyatlandirma",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Butik",
-          "description": "1–25 oda",
-          "price": "29",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.oteldijital.com/fiyatlandirma",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "29",
-            "priceCurrency": "USD",
-            "valueAddedTaxIncluded": false,
-            "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" }
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Standart",
-          "description": "26–75 oda",
-          "price": "59",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.oteldijital.com/fiyatlandirma",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "59",
-            "priceCurrency": "USD",
-            "valueAddedTaxIncluded": false,
-            "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" }
-          }
-        },
-        {
-          "@type": "Offer",
-          "name": "Büyük",
-          "description": "76–150 oda",
-          "price": "99",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "url": "https://www.oteldijital.com/fiyatlandirma",
-          "priceSpecification": {
-            "@type": "UnitPriceSpecification",
-            "price": "99",
-            "priceCurrency": "USD",
-            "valueAddedTaxIncluded": false,
-            "referenceQuantity": { "@type": "QuantitativeValue", "value": 1, "unitCode": "MON" }
-          }
-        }
-      ]
-    },
-    {
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "30 gün bitince ne olur?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Sistem yeni kayıt almayı durdurur; geçmişinizi görmeye devam edersiniz. Hiçbir veri silinmez. Paketi seçtiğiniz anda kaldığınız yerden sürer." }
+          "name": "Fiyatlar ne zaman açıklanacak?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Paketler hazırlanıyor. Açıklandığında bu sayfada yazacak. O zamana kadar otelinizde ücretsiz deneyebilirsiniz." }
         },
         {
           "@type": "Question",
-          "name": "Oda sayım değişirse?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Paket oda sayısına bağlıdır. Otel büyüyünce bir üst pakete geçilir, küçülünce aşağı inilir. Geçiş için yeni bir sözleşme imzalanmaz." }
+          "name": "Deneme için ücret ödüyor muyum?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Deneme için kredi kartı istenmez ve taahhüt yoktur. Bize yazın ya da arayın; otelinizi birlikte açalım." }
         },
         {
           "@type": "Question",
-          "name": "Kontrat imzalamam gerekiyor mu?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Hayır, taahhüt yoktur. İstediğiniz an iptal edersiniz; hizmet ödediğiniz dönemin sonuna kadar sürer ve kalan gün için ek ücret alınmaz. Yıllık ödemeyi seçerseniz iki ay hediyedir; zorunlu değildir." }
+          "name": "Denemede neler var?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Uygulamanın bütün bölümleri: oda durumları ve kat hizmetleri, arıza bildirimi ve süre takibi, depo talebi ve satın alma onayı, transfer, personel ve yetkiler." }
         },
         {
           "@type": "Question",
-          "name": "OtelDijital aboneliğinde neler var?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Kat hizmetleri, arıza ve iş emirleri, depo, görev takibi ve müdür paneli tek OtelDijital ürünü içinde sunulur. Paket oda sayısına göre belirlenir." }
+          "name": "Ek cihaz ya da kurulum gerekir mi?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Personel kendi telefonundan, yönetim bilgisayardan tarayıcıyla girer. Telefonda ana ekrana eklenince uygulama gibi açılır." }
         }
       ]
     }
@@ -141,17 +81,15 @@
 }
 </script>
 </head>
+
 <body>
 
 <!-- ===================================================================
      FİYATLANDIRMA SAYFASI — yalnızca bu konuyu anlatır (Genel Müdür kararı, 2026-09-21).
      Karar kaydı: docs/decisions/008-vitrin-sayfa-mimarisi.md
 
-     DİKKAT: Buradaki dört paket, personel yazılımındaki ödeme duvarıyla (app/src/paketler.ts) BİREBİR AYNI
-     olmak zorundadır. Vitrinin app/ ile ortak kodu yoktur; rakam iki yerde yazılıdır. Biri
-     değişirse diğeri de değişir.
-
-     Fiyatlar yalnızca OtelDijital operasyon yazılımı içindir.
+     2026-12-08: Fiyatlar henüz açıklanmadı; bu sayfa yalnız deneme bilgisini verir.
+     Fiyat açıklanınca paketler hem bu sayfaya hem yapılandırılmış veriye birlikte eklenir.
      =================================================================== -->
 <a class="atla" href="#icerik">İçeriğe atla</a>
 
@@ -179,147 +117,75 @@
       </nav>
     </details>
     <div class="ust-eylem">
-      <a class="ust-giris" href="https://app.oteldijital.com">Giriş Yap</a>
-      <a class="dugme dugme--ince" href="https://app.oteldijital.com"><span class="dugme-yazi"><span class="dugme-onek">30 Gün</span> Ücretsiz Dene</span></a>
+      <a class="ust-giris" href="https://panel.oteldijital.com/login">Giriş Yap</a>
+      <a class="dugme dugme--ince" href="/iletisim"><span class="dugme-yazi"><span class="dugme-onek">Ücretsiz</span> Deneme İsteyin</span></a>
     </div>
   </div>
 </header>
 
 <main id="icerik">
 
-  <!-- ===================== SAYFA BAŞI ===================== -->
+  <!-- ===================== SAYFA BAŞI =====================
+       2026-12-08: Eski sayfadaki dolar fiyatları ve paketler eski bir uygulamaya aitti ve bugünkü
+       uygulamada ödeme yok. Fiyat açıklanana kadar bu sayfa yalnız doğru olanı söyler. -->
   <section class="sayfa-kahraman-alan">
     <div class="kolon sayfa-kahraman">
       <p class="etiket">Fiyatlandırma</p>
-      <h1>Şeffaf fiyat. Oda sayısı kadar <span class="vurgu">ödersiniz.</span></h1>
+      <h1>Fiyatlar çok yakında <span class="vurgu">açıklanıyor.</span></h1>
       <p class="giris">
-        Kurulum ücreti yok, donanım yok, kontrat yok. 30 gün boyunca tüm özellikler açık;
-        beğenmezseniz tek tıkla bırakırsınız. Aşağıdaki fiyatlar iç operasyon merkezi içindir.
+        Paketlerimizi hazırlıyoruz. O zamana kadar OtelDijital'i otelinizde ücretsiz deneyebilirsiniz:
+        kredi kartı istenmez, taahhüt yoktur. Fiyatlar açıklandığında bu sayfada yazacak.
       </p>
       <div class="cta-satir">
-        <a class="dugme dugme--dev" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-        <a class="baglanti" href="#tarife">Paketlere bak</a>
+        <a class="dugme dugme--dev" href="/iletisim">Ücretsiz Deneme İsteyin</a>
+        <a class="baglanti" href="#neler-var">Denemede neler var?</a>
       </div>
-      <p class="guvence">Kredi kartı yok <span aria-hidden="true">·</span> Taahhüt yok <span aria-hidden="true">·</span> 30 gün boyunca tüm özellikler</p>
+      <p class="guvence">Kredi kartı istenmez <span aria-hidden="true">·</span> Taahhüt yok <span aria-hidden="true">·</span> Telefonda ve bilgisayarda çalışır</p>
     </div>
   </section>
 
-  <!-- ===================== TARİFE =====================
-       Dört kart değil, bir tarife: satır satır, aralarında ince çizgi. Kabartma tek yerde (Standart).
-       Paketler personel yazılımındaki ödeme duvarıyla AYNI olmalıdır (app/src/paketler.ts). -->
-  <section class="kolon bolum" id="tarife">
-    <p class="etiket">Paketler</p>
-    <h2>Otelinizin büyüklüğü kadar ödeyin.</h2>
+  <!-- ===================== DENEMEDE NELER VAR =====================
+       Buradaki her madde uygulamada GERÇEKTEN vardır (otel-backend README). Olmayan bir şey yazılmaz. -->
+  <section class="kolon bolum" id="neler-var">
+    <p class="etiket">Denemede neler var</p>
+    <h2>Uygulamanın bütün bölümleri açık.</h2>
     <p class="bolum-giris">
-      Paket oda sayısına göre kendiliğinden belirlenir. Otel büyürse paket de büyür; ara katman,
-      kullanıcı başı ücret ya da gizli kalem yoktur.
+      Deneme kısıtlı bir sürüm değildir; otelinizde gerçekte kullanacağınız uygulamanın kendisidir.
     </p>
 
-    <ul class="tarife">
-      <li class="plan">
-        <div class="plan-ad">
-          <h3>Butik</h3>
-          <p class="plan-oda">1–25 oda</p>
+    <ul class="hizmetler">
+      <li class="hizmet">
+        <span class="hizmet-no">01</span>
+        <div>
+          <h3>Oda durumları ve kat hizmetleri</h3>
+          <p>Dolu, temizlik bekliyor, temiz, satışa hazır, hizmet dışı. Kat görevlisi <b>Başla · Bitirdim · Yapılamadı</b> ile ilerler; kat şefi denetler.</p>
         </div>
-        <p class="plan-fiyat"><span class="para">$</span><span class="rakam">29</span><span class="donem">USD / ay</span></p>
-        <ul class="plan-liste">
-          <li>Sınırsız personel</li>
-          <li>QR ile oda ekranları</li>
-          <li>Arıza → iş emri, süre takibi</li>
-          <li>Misafir yorum kalkanı</li>
-          <li>İnternetsiz çalışma</li>
-        </ul>
-        <a class="dugme dugme--sessiz" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
       </li>
-
-      <li class="plan plan--one">
-        <div class="plan-ad">
-          <p class="plan-rozet">En çok tercih edilen</p>
-          <h3>Standart</h3>
-          <p class="plan-oda">26–75 oda</p>
+      <li class="hizmet">
+        <span class="hizmet-no">02</span>
+        <div>
+          <h3>Arıza bildirimi ve süre takibi</h3>
+          <p>Arıza ilgili birime düşer. Süresini aşan iş yönetime telefon bildirimiyle haber verilir.</p>
         </div>
-        <p class="plan-fiyat"><span class="para">$</span><span class="rakam">59</span><span class="donem">USD / ay</span></p>
-        <ul class="plan-liste">
-          <li><b>Butik'teki her şey</b></li>
-          <li>Depo ve satın alma zinciri (üç imza)</li>
-          <li>Fatura ve kanıt fotoğrafı arşivi</li>
-          <li>Fire ve uyuşmazlık alarmı</li>
-          <li>Vardiya raporları</li>
-        </ul>
-        <a class="dugme dugme--dev" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
       </li>
-
-      <li class="plan">
-        <div class="plan-ad">
-          <h3>Büyük</h3>
-          <p class="plan-oda">76–150 oda</p>
+      <li class="hizmet">
+        <span class="hizmet-no">03</span>
+        <div>
+          <h3>Depo talebi ve satın alma</h3>
+          <p>Talep onaydan geçer; talebi açan kendi talebini onaylayamaz. Onaylanan sipariş tedarikçiye WhatsApp ile gider.</p>
         </div>
-        <p class="plan-fiyat"><span class="para">$</span><span class="rakam">99</span><span class="donem">USD / ay</span></p>
-        <ul class="plan-liste">
-          <li><b>Standart'taki her şey</b></li>
-          <li>Kurulum ve personel eğitimi</li>
-          <li>Öncelikli destek</li>
-        </ul>
-        <a class="dugme dugme--sessiz" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
       </li>
-
-      <li class="plan">
-        <div class="plan-ad">
-          <h3>Kurumsal</h3>
-          <p class="plan-oda">150+ oda</p>
+      <li class="hizmet">
+        <span class="hizmet-no">04</span>
+        <div>
+          <h3>Personel ve yetkiler</h3>
+          <p>Her çalışan kendi departmanını ve kendisine verilen yetkileri görür. Kim, ne zaman, ne yaptı kayıt altında durur.</p>
         </div>
-        <p class="plan-fiyat"><span class="rakam rakam--yazi">Özel teklif</span></p>
-        <ul class="plan-liste">
-          <li><b>Büyük'teki her şey</b></li>
-          <li>Birden çok otel, tek çatı</li>
-          <li>Kurumsal fatura ve sözleşme</li>
-        </ul>
-        <!-- Eskiden doğrudan mailto idi (v1-1-notlari · B4, iletişim formu yokken alınmış karar).
-             Form geldikten sonra sitedeki tek huni İletişim sayfasıdır; şeffaflık bloğundaki
-             "özel kurumsal teklif" bağlantısı da oraya gider. İki farklı hedef karışıklık yaratırdı. -->
-        <a class="dugme dugme--sessiz" href="/iletisim">Teklif Alın</a>
       </li>
     </ul>
-
-    <!-- ===================== ŞEFFAFLIK BLOĞU (denetim · Madde 4) =====================
-         Denetim: fiyat döviz cinsinden veriliyordu ama hangi para birimi olduğu, verginin dahil olup
-         olmadığı ve faturanın nasıl kesileceği hiçbir yerde yazmıyordu. Döviz fiyatlandırma bilinçli
-         bir karardır ve KORUNUR (Genel Müdür, 2026-09-21); sorun para birimi değil, açıklanmamış olmasıydı.
-
-         KÜÇÜK PUNTO DEĞİL: bu blok dipnot gibi değil, tarifenin devamı gibi okunur. Ticari kararlar
-         docs/decisions/012-fiyat-seffafligi.md içinde; oradaki bir cümle değişirse burası da değişir. -->
-    <dl class="seffaflik">
-      <div class="seffaflik-satir">
-        <dt>Para birimi</dt>
-        <dd>Fiyatlar <b>ABD doları (USD)</b> cinsindendir. Oteller döviz üzerinden satış yaptığı için fiyatlama da dövizdir.</dd>
-      </div>
-      <div class="seffaflik-satir">
-        <dt>KDV</dt>
-        <dd>Fiyatlara <b>KDV dahil değildir.</b> Yurt içi satışlarda faturaya <b>%20 KDV</b> eklenir.</dd>
-      </div>
-      <div class="seffaflik-satir">
-        <dt>Faturalandırma</dt>
-        <dd>Fatura <b>Türk lirası</b> olarak kesilir. Çevrim, <b>fatura tarihindeki TCMB döviz satış kuru</b> üzerinden yapılır.</dd>
-      </div>
-      <div class="seffaflik-satir">
-        <dt>Ödeme</dt>
-        <dd>Aylık ya da yıllık dönemlerle; <b>kredi kartı veya havale/EFT</b>. Yıllık ödemede iki ay hediyedir.</dd>
-      </div>
-      <div class="seffaflik-satir">
-        <dt>Taahhüt ve iptal</dt>
-        <dd><b>Taahhüt yoktur.</b> İstediğiniz an iptal edersiniz; hizmet, ödemesi yapılmış dönemin sonuna kadar sürer. Kalan gün için ek ücret alınmaz.</dd>
-      </div>
-      <div class="seffaflik-satir">
-        <dt>Büyük oteller</dt>
-        <dd>76 odadan sonrası <b>Büyük</b> pakettedir. 150 odanın üstünde, birden çok otelde ya da özel ihtiyaçta <a href="/iletisim">özel kurumsal teklif</a> veririz.</dd>
-      </div>
-    </dl>
-
-    <p class="fiyat-dip">Listelenen fiyatlar tek bir otel içindir ve aylık aboneliğe göre yazılmıştır.</p>
   </section>
 
-  <!-- ===================== SIK SORULANLAR =====================
-       Dört soru, dört kısa cevap. Aynı hizmet listesi düzeni kullanılır; yeni bir kalıp icat edilmez. -->
+  <!-- ===================== SIK SORULANLAR ===================== -->
   <section class="kolon bolum" id="sorular">
     <p class="etiket">Sık sorulanlar</p>
     <h2>Fiyatla ilgili dört soru.</h2>
@@ -328,48 +194,49 @@
       <li class="hizmet">
         <span class="hizmet-no">01</span>
         <div>
-          <h3>30 gün bitince ne olur?</h3>
-          <p>Sistem yeni kayıt almayı durdurur; geçmişinizi görmeye devam edersiniz. <b>Hiçbir veri silinmez.</b> Paketi seçtiğiniz anda kaldığınız yerden sürer.</p>
+          <h3>Fiyatlar ne zaman açıklanacak?</h3>
+          <p>Paketler hazırlanıyor. Açıklandığında bu sayfada yazacak. O zamana kadar otelinizde ücretsiz deneyebilirsiniz.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">02</span>
         <div>
-          <h3>Oda sayım değişirse?</h3>
-          <p>Paket oda sayısına bağlıdır. Otel büyüyünce bir üst pakete geçilir, küçülünce aşağı inilir. Geçiş için yeni bir sözleşme imzalanmaz.</p>
+          <h3>Deneme için ücret ödüyor muyum?</h3>
+          <p>Hayır. Deneme için kredi kartı istenmez ve taahhüt yoktur. Bize yazın ya da arayın; otelinizi birlikte açalım.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">03</span>
         <div>
-          <h3>Kontrat imzalamam gerekiyor mu?</h3>
-          <p>Hayır, taahhüt yoktur. İstediğiniz an iptal edersiniz; hizmet ödediğiniz dönemin sonuna kadar sürer ve kalan gün için ek ücret alınmaz. Yıllık ödemeyi seçerseniz iki ay hediyedir; zorunlu değildir.</p>
+          <h3>Denemede neler var?</h3>
+          <p>Uygulamanın bütün bölümleri: oda durumları ve kat hizmetleri, arıza bildirimi ve süre takibi, depo talebi ve satın alma onayı, transfer, personel ve yetkiler.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">04</span>
         <div>
-          <h3>OtelDijital aboneliğinde neler var?</h3>
-          <p>Kat hizmetleri, arıza ve iş emirleri, depo, görev takibi ve müdür paneli tek OtelDijital ürünü içinde sunulur. Paket oda sayısına göre belirlenir.</p>
+          <h3>Ek cihaz ya da kurulum gerekir mi?</h3>
+          <p>Hayır. Personel kendi telefonundan, yönetim bilgisayardan tarayıcıyla girer. Telefonda ana ekrana eklenince uygulama gibi açılır.</p>
         </div>
       </li>
     </ul>
 
     <div class="bolum-cta">
       <a class="dugme dugme--sessiz" href="/iletisim">Başka bir sorum var</a>
-      <p class="bolum-cta-not">Yazın, aynı gün sade bir cevap alın. Üyelik gerekmez.</p>
+      <p class="bolum-cta-not">Arayın, WhatsApp'tan ya da e-postayla yazın.</p>
     </div>
   </section>
 
   <!-- ===================== KAPANIŞ ===================== -->
   <section class="kolon kapanis">
-    <h2>Bu akşamki vardiyada kullanmaya başlayın.</h2>
-    <p>Kurulum 20 dakika. Personelin öğrenmesi bir kahve molası.</p>
-    <a class="dugme dugme--dev" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-    <p class="guvence-tek">✓ Kredi kartı yok &nbsp;·&nbsp; ✓ Taahhüt yok &nbsp;·&nbsp; ✓ 30 gün boyunca tüm özellikler</p>
+    <h2>Otelinizde ücretsiz deneyin.</h2>
+    <p>Personel telefonundan girer; mağazadan uygulama indirmek gerekmez.</p>
+    <a class="dugme dugme--dev" href="/iletisim">Ücretsiz Deneme İsteyin</a>
+    <p class="guvence-tek">✓ Kredi kartı istenmez &nbsp;·&nbsp; ✓ Taahhüt yok &nbsp;·&nbsp; ✓ Telefonda ve bilgisayarda çalışır</p>
   </section>
 
 </main>
+
 
 <footer class="alt">
   <div class="kolon alt-ic">
@@ -395,9 +262,9 @@
         <div class="alt-grup">
           <span class="alt-baslik">Hızlı erişim</span>
           <nav class="alt-baglantilar" aria-label="Hızlı erişim">
-            <a href="https://app.oteldijital.com">Giriş Yap</a>
-            <a href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-            <a href="mailto:merhaba@oteldijital.com">merhaba@oteldijital.com</a>
+            <a href="https://panel.oteldijital.com/login">Giriş Yap</a>
+            <a href="/iletisim">Ücretsiz Deneme İsteyin</a>
+            <a href="mailto:info@oteldijital.com">info@oteldijital.com</a>
           </nav>
         </div>
       </div>
@@ -406,15 +273,13 @@
          Dış denetim: sitede telefon, adres ve tüzel kişilik bilgisi yok; bu en ciddi güven açığı.
          Değerler Genel Müdür'den 2026-09-22'de geldi ve blok açıldı (docs/decisions/010).
          Aynı blok on iki sayfada birebir aynıdır: biri değişirse hepsi değişmelidir.
-         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+908501234567) — telefon uygulaması böyle bekler. -->
+         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+905304515816) — telefon uygulaması böyle bekler. -->
     <div class="kunye">
       <p class="kunye-ad">OtelDijital Yazılım Teknolojileri A.Ş.</p>
       <p class="kunye-satir">
-        <a class="kunye-tel" href="tel:+908501234567">+90 850 123 45 67</a>
+        <a class="kunye-tel" href="tel:+905304515816">0530 451 58 16</a>
         <span class="kunye-ayrac" aria-hidden="true">·</span>
         <span>Kayseri, Türkiye</span>
-        <span class="kunye-ayrac" aria-hidden="true">·</span>
-        <span>Kayseri VD · 1234567890</span>
       </p>
     </div>
 

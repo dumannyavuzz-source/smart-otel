@@ -46,8 +46,8 @@
   "name": "OtelDijital",
   "url": "https://www.oteldijital.com/",
   "logo": "https://www.oteldijital.com/dokunma-simgesi.png",
-  "email": "merhaba@oteldijital.com",
-  "telephone": "+908501234567",
+  "email": "info@oteldijital.com",
+  "telephone": "+905304515816",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Kayseri",
@@ -79,8 +79,10 @@
      Yeni bölüm eklenecekse önce hangisinin çıkacağına karar verilir. Ayrıntı isteyen içerik
      ana sayfaya değil, /ic-operasyon sayfasına gider.
 
-     UYGULAMA ADRESİ: Bütün "30 Gün Ücretsiz Dene" ve "Giriş Yap" düğmeleri https://app.oteldijital.com adresine gider
-     (2026-10-03; önceki /giris ve /kayit yolları 404 veriyordu). Adres değişirse beş sayfada birden güncellenir (docs/deployment-checklist.md · 6.3).
+     UYGULAMA ADRESİ (2026-12-08): "Giriş Yap" https://panel.oteldijital.com/login adresine gider.
+     "Ücretsiz Deneme İsteyin" /iletisim sayfasına gider: uygulamada kayıt şimdilik davet koduyla
+     açılır, kodu otele biz veririz. Kendi kendine kayıt açılınca düğme kayıt sayfasına çevrilir.
+     Eski adres (app.oteldijital.com) ayrı, eski bir uygulamadır; siteden ona bağlantı verilmez.
      Hizmet sayfalarındaki "Bilgi Al" düğmeleri kayıt sayfasına DEĞİL, İletişim sayfasına (/iletisim) gider.
      ADRESLER UZANTISIZDIR (/ic-operasyon): Vercel "cleanUrls" ile yayınlar, yerel sunucu da aynısını yapar.
      =================================================================== -->
@@ -112,12 +114,12 @@
       </nav>
     </details>
     <!-- Sağda iki şey: sade "Giriş Yap" bağlantısı (mevcut müşteri) ve tek eylem düğmesi (yeni müşteri).
-         Düğmenin metni SİTENİN HER YERİNDE aynıdır: "30 Gün Ücretsiz Dene" (denetim · Madde 7).
+         Düğmenin metni SİTENİN HER YERİNDE aynıdır: "Ücretsiz Deneme İsteyin" ve /iletisim sayfasına gider (2026-12-08; kendi kendine kayıt gelene kadar).
          Bu düğmenin eski adı değiştirildi: takvim üzerinden ilerleyen canlı bir tanıtım akışımız
          olmadığı için o sözcük siteden tamamen kaldırıldı. Gerekçe: docs/decisions/015-cta-birligi.md -->
     <div class="ust-eylem">
-      <a class="ust-giris" href="https://app.oteldijital.com">Giriş Yap</a>
-      <a class="dugme dugme--ince" href="https://app.oteldijital.com"><span class="dugme-yazi"><span class="dugme-onek">30 Gün</span> Ücretsiz Dene</span></a>
+      <a class="ust-giris" href="https://panel.oteldijital.com/login">Giriş Yap</a>
+      <a class="dugme dugme--ince" href="/iletisim"><span class="dugme-yazi"><span class="dugme-onek">Ücretsiz</span> Deneme İsteyin</span></a>
     </div>
   </div>
 </header>
@@ -134,19 +136,19 @@
       <p class="etiket">OtelDijital / Otel operasyon yazılımı</p>
       <h1>Oteldeki her iş,<br /><span class="vurgu">tek bir merkezde.</span></h1>
       <p class="giris">
-        Kat hizmetlerinden arızaya, depodan günlük görevlere.
+        Kat hizmetlerinden arızaya, depodan ön büroya.
         Ekibiniz telefonundan bildirir; siz operasyonu tek yerden takip edersiniz.
       </p>
 
       <!-- CTA hiyerarşisi (denetim · Madde 7): en güçlü teklif birincil düğmededir.
-           Önceki düzende birincil düğme yalnızca sayfayı aşağı kaydırıyordu; 30 günlük ücretsiz
+           Önceki düzende birincil düğme yalnızca sayfayı aşağı kaydırıyordu; ücretsiz
            deneme ise ikincil konumdaydı. Yerleri değişti. İkincil çağrı sessiz bağlantı biçimindedir. -->
       <div class="cta-satir">
-        <a class="dugme dugme--dev" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
+        <a class="dugme dugme--dev" href="/iletisim">Ücretsiz Deneme İsteyin</a>
         <a class="baglanti" href="#ekranlar">Ürünü yakından görün <span aria-hidden="true">↗</span></a>
       </div>
 
-      <p class="guvence">Kredi kartı yok <span aria-hidden="true">·</span> Taahhüt yok <span aria-hidden="true">·</span> 30 gün boyunca tüm özellikler</p>
+      <p class="guvence">Kredi kartı istenmez <span aria-hidden="true">·</span> Taahhüt yok <span aria-hidden="true">·</span> Telefonda ve bilgisayarda çalışır</p>
     </div>
 
     <!-- Kodla çizilen telefon: ekranında otelde o an olan bitenin örneği akar (hareket.js) -->
@@ -162,23 +164,23 @@
           <ol class="akis-liste" id="akisListesi">
             <li class="olay">
               <span class="olay-ikon" aria-hidden="true">🧹</span>
-              <span class="olay-metin"><b>Oda 204</b> temizlendi<span class="olay-kim">Ayşe · kat görevlisi</span></span>
-              <span class="rozet rozet--tamam">✓ Hazır</span>
+              <span class="olay-metin"><b>Oda 204</b> denetimden geçti<span class="olay-kim">Kat şefi onayladı</span></span>
+              <span class="rozet rozet--tamam">✓ Satışa hazır</span>
             </li>
             <li class="olay">
               <span class="olay-ikon" aria-hidden="true">🔧</span>
-              <span class="olay-metin"><b>Klima arızası</b> bildirildi<span class="olay-kim">Oda 118 · 30 dk hedef</span></span>
-              <span class="rozet rozet--atandi">Teknisyene atandı</span>
+              <span class="olay-metin"><b>Klima arızası</b> bildirildi<span class="olay-kim">Oda 118 · acil · 30 dk</span></span>
+              <span class="rozet rozet--atandi">Teknik servise düştü</span>
             </li>
             <li class="olay">
               <span class="olay-ikon" aria-hidden="true">📦</span>
-              <span class="olay-metin"><b>7,5 Kg domates</b> teslim alındı<span class="olay-kim">Fatura fotoğrafı eklendi</span></span>
-              <span class="rozet rozet--tamam">✓ Kayıtta</span>
+              <span class="olay-metin"><b>20 havlu, 50 terlik</b> istendi<span class="olay-kim">Kat arabası · depo talebi</span></span>
+              <span class="rozet rozet--atandi">Depoya düştü</span>
             </li>
             <li class="olay">
-              <span class="olay-ikon" aria-hidden="true">💬</span>
-              <span class="olay-metin"><b>Oda 309</b> misafiri 2 yıldız verdi<span class="olay-kim">"Oda soğuktu"</span></span>
-              <span class="rozet rozet--uyari">Müdüre bildirildi</span>
+              <span class="olay-ikon" aria-hidden="true">⏰</span>
+              <span class="olay-metin"><b>Musluk arızası</b> süresini aştı<span class="olay-kim">Oda 305 · 2 saat geçti</span></span>
+              <span class="rozet rozet--uyari">Yönetime bildirildi</span>
             </li>
           </ol>
         </div>
@@ -187,8 +189,8 @@
       <!-- Müdürün tek bakışta gördüğü şey, telefonun önünde duran mat kartta -->
       <div class="kumanda-kart">
         <span class="kumanda-kart-ust"><span class="nabiz" aria-hidden="true"></span> Kumanda</span>
-        <b class="kumanda-kart-sayi">0 gecikme</b>
-        <p class="kumanda-kart-not">3 iş sürüyor · 2 talep onay bekliyor</p>
+        <b class="kumanda-kart-sayi">6 oda hazır</b>
+        <p class="kumanda-kart-not">9 oda temizlik bekliyor · 1 açık arıza</p>
       </div>
 
       <p class="akis-dip">Örnek akış. Gerçek otelinizde bu satırlar sizin odalarınızdan düşer.</p>
@@ -196,7 +198,7 @@
   </div>
   <div class="kolon kahraman-alt">
     <p>Her departman için sade.<br /><b>Oteliniz için bir bütün.</b></p>
-    <ul aria-label="OtelDijital çalışma alanları"><li>Kat hizmetleri</li><li>Teknik servis</li><li>Depo</li><li>Yönetim</li></ul>
+    <ul aria-label="OtelDijital çalışma alanları"><li>Kat hizmetleri</li><li>Teknik servis</li><li>Ön büro</li><li>Yönetim</li></ul>
     <a href="#ekranlar" class="asagi-baglanti" aria-label="Ürün ekranlarına git">Keşfedin <span aria-hidden="true">↓</span></a>
   </div>
   </section>
@@ -209,13 +211,14 @@
     <h2>Otelin içinde olup biten her şeyin tek kaydı.</h2>
     <p class="bolum-giris">
       OtelDijital, küçük ve orta ölçekli oteller için kurulmuş bir otel operasyon merkezidir.
-      Kat görevlisi, teknisyen, depo sorumlusu ve müdür aynı anda burayı kullanır.
-      Telefonda çalışır: indirilecek kalın bir program, kurulacak bir sunucu ya da öğrenilecek bir menü yoktur.
+      Kat görevlisi, kat şefi, teknisyen, resepsiyon, depo sorumlusu ve müdür aynı anda burayı kullanır.
+      Telefonda ve bilgisayarda tarayıcıdan çalışır: kurulacak bir program ya da sunucu yoktur.
+      Telefonun ana ekranına eklenince uygulama gibi açılır ve bildirim alır.
     </p>
     <p class="bolum-giris">
-      Otelde bir iş doğduğu anda — oda temizlendi, klima bozuldu, malzeme geldi, misafir şikâyet etti —
-      o iş merkeze düşer, sahibini bulur ve kapanana kadar kaybolmaz.
-      Geriye <b>sonradan değiştirilemeyen</b> bir kayıt kalır.
+      Otelde bir iş doğduğu anda — oda temizlendi, klima bozuldu, malzeme lazım, misafir çıktı —
+      o iş doğru birime düşer, sahibini bulur ve kapanana kadar listeden kaybolmaz.
+      Geriye <b>kim, ne zaman, ne yaptı</b> diye bir kayıt kalır.
     </p>
 
     <!-- Operasyonun üç alanı, ÖZET hâlinde (denetim · Madde 9).
@@ -227,14 +230,14 @@
         <span class="alan-no">01</span>
         <div>
           <h3>Oda operasyonu</h3>
-          <p>Her odanın durumu tek listede: kirli, temizleniyor, temiz, arızalı, satışa hazır.</p>
+          <p>Her odanın durumu tek listede: dolu, temizlik bekliyor, temiz, satışa hazır, hizmet dışı.</p>
         </div>
       </li>
       <li class="alan-ozet">
         <span class="alan-no">02</span>
         <div>
-          <h3>Depo ve malzeme</h3>
-          <p>Bir malzeme üç adımda yürür: personel ister, müdür onaylar, depo görevlisi teslim alır.</p>
+          <h3>Depo ve sipariş</h3>
+          <p>Personel ihtiyacını listeden seçer, talep depoya düşer. Tedarikçi siparişi yönetici onayından sonra WhatsApp ile gider.</p>
         </div>
       </li>
       <li class="alan-ozet">
@@ -255,8 +258,8 @@
         <h2 id="urun-ekranlari-baslik">Sahada <span class="vurgu">sade.</span><br />Yönetimde <span class="vurgu">net.</span></h2>
         <p class="urun-vitrini-giris">Herkes kendi işine odaklanır. Aynı operasyon, her rol için anlaşılır bir ekrana dönüşür.</p>
         <ol class="urun-rolleri">
-          <li><span class="urun-rol-no">01</span><div><h3>Personelin elinde</h3><p>Odayı kontrol et. Eksik veya arızayı bildir. Büyük düğmelerle işi ilerlet.</p></div></li>
-          <li><span class="urun-rol-no">02</span><div><h3>Müdürün önünde</h3><p>Geciken işleri ve bekleyen onayları gör. İlgilenmen gereken işi bul.</p></div></li>
+          <li><span class="urun-rol-no">01</span><div><h3>Personelin elinde</h3><p>Görevini başlat ve bitir. Yapamıyorsan "Yapılamadı" de, arızayı tek dokunuşla bildir.</p></div></li>
+          <li><span class="urun-rol-no">02</span><div><h3>Müdürün önünde</h3><p>Hazır odaları, temizlik bekleyenleri ve açık arızaları tek ekranda gör.</p></div></li>
         </ol>
         <a class="dugme urun-incele" href="/ic-operasyon">OtelDijital’i keşfedin <span aria-hidden="true">↗</span></a>
         <p class="urun-ornek-notu">Mevcut uygulama ekranlarıdır.<br />Gösterilen tüm bilgiler örnektir.</p>
@@ -264,12 +267,12 @@
       <div class="urun-vitrini-sahne">
         <figure class="urun-onizleme urun-onizleme--saha">
           <div class="urun-ekran-etiketi"><span>01 / SAHA</span><b>Kat hizmetleri</b></div>
-          <div class="urun-cihaz"><img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" loading="lazy" decoding="async" alt="Kat görevlisinin ekranı: Oda Hazır, Eksik Var ve Sorun Bildir düğmeleri." /></div>
+          <div class="urun-cihaz"><img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" loading="lazy" decoding="async" alt="Kat görevlisinin Görevlerim ekranı: 101 numaralı oda için Başla, Yapılamadı ve Arıza bildir düğmeleri." /></div>
           <figcaption>Bir oda. Üç net işlem.</figcaption>
         </figure>
         <figure class="urun-onizleme urun-onizleme--yonetim">
           <div class="urun-ekran-etiketi"><span>02 / YÖNETİM</span><b>Müdür paneli</b></div>
-          <div class="urun-cihaz"><img src="/gorseller/uygulama/kumanda.jpg" width="375" height="811" loading="lazy" decoding="async" alt="Müdürün kumanda ekranı: geciken işler, bekleyen onaylar ve vardiyanın özeti tek listede." /></div>
+          <div class="urun-cihaz"><img src="/gorseller/uygulama/kumanda.jpg" width="390" height="843" loading="lazy" decoding="async" alt="Yöneticinin ana sayfası: hazır oda, temizlik bekleyen oda ve açık teknik servis sayıları, altında oda durumu listesi." /></div>
           <figcaption>Öncelikler tek bakışta.</figcaption>
         </figure>
       </div>
@@ -295,15 +298,15 @@
            (üç imza) ana sayfada dört kez tekrarlandığını saptamıştı (Madde 9). -->
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Depodan çıkan malzeme deftere yazılır; defter kaybolur. "10 Kg istedik, kaç geldi?" sorusu cevapsız kalır.</p>
-        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Her ürün üç ayrı imzadan geçer ve istenen · onaylanan · gelen miktar yan yana durur. Eksik geldiyse kanıt fotoğrafı istenir.</p>
+        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Malzeme talebi adediyle ve birimiyle depoya düşer. Kim istedi, kim üstlendi, ne zaman kapandı kayıtta durur. Tedarikçi siparişini yönetici onaylar.</p>
       </li>
       <li class="sorun">
-        <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Mutsuz misafir çıkışta bir şey söylemez. Söylediğini bir hafta sonra internette okursunuz.</p>
-        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Misafir odadaki kareyi okutur, bir yüz seçer. Puan düşükse müdüre anında düşer; misafir hâlâ oteldedir.</p>
+        <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Resepsiyon odanın hazır olup olmadığını kat şefine telefonla sorar; misafir lobide bekler.</p>
+        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Kat şefi onaylamadan oda satışa açılmaz. Resepsiyon hazır odayı ön büro ekranında sormadan görür.</p>
       </li>
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Müdür sabah tek tek arayıp "her şey yolunda mı?" diye sorar. Cevaplar iyi niyetlidir, ölçülemez.</p>
-        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Kumanda ekranında kırmızı yoksa gerçekten yolundadır. Kırmızı varsa neyin, kimde ve kaç dakikadır beklediği yazar.</p>
+        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Ana sayfada hazır oda, bekleyen temizlik ve açık arıza sayıları durur. Süresi geçen iş yönetimin telefonuna bildirim olarak düşer.</p>
       </li>
     </ul>
   </section>
@@ -326,28 +329,28 @@
         <span class="alan-no">01</span>
         <div>
           <h3>Bildir</h3>
-          <p>Görevli kapıdaki kareyi okutur, üç butondan birine dokunur. Yazı yazmaz, kimseyi aramaz.</p>
+          <p>Görevli kapıdaki QR etiketi okutur ya da kendi ekranından "Arıza bildir"e dokunur; arızayı listeden seçer.</p>
         </div>
       </li>
       <li class="alan-ozet">
         <span class="alan-no">02</span>
         <div>
           <h3>Ata</h3>
-          <p>Bildirim kendiliğinden iş emrine döner ve doğru kişiye düşer. Süre o an işlemeye başlar.</p>
+          <p>İş emri doğru birime düşer, oradakilerin telefonuna bildirim gider. Süre o an işlemeye başlar.</p>
         </div>
       </li>
       <li class="alan-ozet">
         <span class="alan-no">03</span>
         <div>
           <h3>Yap</h3>
-          <p>Teknisyen işi telefonundan ilerletir. Telefon çekmeyen bodrumda bile çalışır.</p>
+          <p>Teknisyen işi telefonundan üstlenir ve kapatır. Süre aşılırsa yönetim uyarılır.</p>
         </div>
       </li>
       <li class="alan-ozet">
         <span class="alan-no">04</span>
         <div>
           <h3>Tamamla</h3>
-          <p>İş kapanır ve kayda geçer: kim aldı, kim çözdü, ne kadar sürdü. Kayıt değiştirilemez.</p>
+          <p>İş kapanır ve kayda geçer: kim bildirdi, kim üstlendi, ne zaman kapandı.</p>
         </div>
       </li>
     </ol>
@@ -377,12 +380,12 @@
       <li class="deger">
         <div class="deger-bas">
           <span class="deger-no">01</span>
-          <h3>Kayıp Kontrolü</h3>
+          <h3>Satın Alma Kontrolü</h3>
         </div>
         <div class="deger-yazi">
           <p>
-            Depodan çıkan her ürün üç ayrı imzadan geçer: isteyen, onaylayan, teslim alan.
-            <b>Aynı kişi iki imzayı atamaz</b> — kural ekranda değil, veritabanında durur.
+            Satın alma kararı yönetimdedir: <b>mutfak şefi ya da kat şefi kendi talebini onaylayamaz</b>.
+            Onaylanan sipariş tedarikçiye WhatsApp ile gider; tedarikçi yalnız kendi siparişini görür, fiyatı ve stoğu görmez.
           </p>
         </div>
       </li>
@@ -390,12 +393,12 @@
       <li class="deger">
         <div class="deger-bas">
           <span class="deger-no">02</span>
-          <h3>Fire Takibi</h3>
+          <h3>Temizlik Denetimi</h3>
         </div>
         <div class="deger-yazi">
           <p>
-            10 Kg onaylandı, 7,5 Kg geldiyse aradaki fark bir iddiadır ve <b>kanıtsız kayda geçmez</b>.
-            Eksik ya da çürük mal, fotoğrafıyla birlikte müdürün paneline düşer.
+            Görevli temizliği bitirince kontrol listesini ve odaya bıraktığı malzemeyi girer.
+            <b>Kat şefi onaylamadan oda satışa açılmaz</b>; reddedilen oda aynı görevliye geri döner.
           </p>
         </div>
       </li>
@@ -403,12 +406,12 @@
       <li class="deger">
         <div class="deger-bas">
           <span class="deger-no">03</span>
-          <h3>Operasyon Asistanı</h3>
+          <h3>Süre Takibi</h3>
         </div>
         <div class="deger-yazi">
           <p>
-            Arıza bildirimi kendiliğinden iş emrine döner, süre işlemeye başlar.
-            Süre aşılırsa müdürün telefonunda <b>zarif bir çan</b> çalar — siren değil.
+            Her arızanın bir süresi vardır: acil işte 30 dakika, normalde 2 saat.
+            Süre aşılırsa ilgili birime ve <b>yönetimin telefonuna</b> bildirim gider.
           </p>
         </div>
       </li>
@@ -428,35 +431,35 @@
         <span class="hizmet-no">01</span>
         <div>
           <h3>Personel öğrenebilir mi?</h3>
-          <p>Kat görevlisinin ekranında üç büyük buton vardır: <b>Oda Hazır · Eksik Var · Bir Şey Bozuk</b>. Yazı yazılmaz, menü aranmaz. Öğrenmesi bir kahve molası sürer.</p>
+          <p>Kat görevlisi yalnız kendi görevlerini görür. Her odada büyük düğmeler vardır: <b>Başla · Bitirdim · Yapılamadı · Arıza bildir</b>. Arıza yazılarak değil, listeden seçilerek bildirilir.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">02</span>
         <div>
           <h3>Şifresini unutan personel ne yapar?</h3>
-          <p>Mail linki beklemez. Müdür paneli açar, yeni şifreyi yazar ve söyler — <b>beş saniye</b>. Doğrulama bağlantısı, "spam klasörüne bak" telefonu yok.</p>
+          <p>Mail linki beklemez. Yönetici Personel ekranında <b>Parola ver</b>'e basar, yeni parolayı yazar ve kişiye söyler. Kişinin açık kalan oturumu da kapanır.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">03</span>
         <div>
-          <h3>İnternet kesilirse ne olur?</h3>
-          <p>Telefon çekmeyen bodrumda bile çalışır. Kayıt telefonda bekler, bağlantı gelince kendiliğinden gider; ekran o an "✓" der.</p>
+          <h3>Telefona uygulama indirmek gerekir mi?</h3>
+          <p>Hayır. Adresi telefonda açıp <b>ana ekrana eklersiniz</b>; uygulama gibi açılır ve bildirim alır. iPhone'da iOS 16.4 ve sonrası gerekir. İnternet bağlantısı gerekir.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">04</span>
         <div>
-          <h3>Kurulum ne kadar sürer?</h3>
-          <p>Yaklaşık <b>20 dakika</b>: odalar tanımlanır, kapılara kare kod yapıştırılır, personel eklenir. Donanım almanız gerekmez.</p>
+          <h3>Kurulumda ne yapılır?</h3>
+          <p>Odalar ve personel tanımlanır, QR etiketleri basılıp kapılara yapıştırılır. Donanım almanız gerekmez. Deneme döneminde kurulumu sizinle birlikte yapıyoruz.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">05</span>
         <div>
-          <h3>Fiyat nasıl belirleniyor?</h3>
-          <p>Oda sayısına göre. Fiyatlar USD cinsindendir ve KDV dahil değildir; ayrıntısı <a class="baglanti" href="/fiyatlandirma">Fiyatlandırma sayfasında</a>.</p>
+          <h3>Fiyat ne kadar?</h3>
+          <p>Deneme ücretsizdir ve kredi kartı istenmez. Fiyatlar henüz açıklanmadı; açıklandığında <a class="baglanti" href="/fiyatlandirma">Fiyatlandırma sayfasında</a> yazacak.</p>
         </div>
       </li>
     </ul>
@@ -464,11 +467,11 @@
 
   <!-- ===================== KAPANIŞ ===================== -->
   <section class="kolon kapanis">
-    <h2>Bu akşamki vardiyada kullanmaya başlayın.</h2>
-    <p>Kurulum 20 dakika. Personelin öğrenmesi bir kahve molası.</p>
-    <a class="dugme dugme--dev" href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-    <p class="guvence-tek">✓ Kredi kartı yok &nbsp;·&nbsp; ✓ Taahhüt yok &nbsp;·&nbsp; ✓ 30 gün boyunca tüm özellikler</p>
-    <a class="baglanti" href="/fiyatlandirma">Fiyatları Gör</a>
+    <h2>Otelinizde ücretsiz deneyin.</h2>
+    <p>Bize yazın ya da arayın; otelinize bir deneme hesabı açalım.</p>
+    <a class="dugme dugme--dev" href="/iletisim">Ücretsiz Deneme İsteyin</a>
+    <p class="guvence-tek">✓ Kredi kartı istenmez &nbsp;·&nbsp; ✓ Taahhüt yok</p>
+    <a class="baglanti" href="/ic-operasyon">Neler yapabildiğini görün</a>
   </section>
 
 </main>
@@ -498,9 +501,9 @@
         <div class="alt-grup">
           <span class="alt-baslik">Hızlı erişim</span>
           <nav class="alt-baglantilar" aria-label="Hızlı erişim">
-            <a href="https://app.oteldijital.com">Giriş Yap</a>
-            <a href="https://app.oteldijital.com">30 Gün Ücretsiz Dene</a>
-            <a href="mailto:merhaba@oteldijital.com">merhaba@oteldijital.com</a>
+            <a href="https://panel.oteldijital.com/login">Giriş Yap</a>
+            <a href="/iletisim">Ücretsiz Deneme İsteyin</a>
+            <a href="mailto:info@oteldijital.com">info@oteldijital.com</a>
           </nav>
         </div>
       </div>
@@ -509,15 +512,15 @@
          Dış denetim: sitede telefon, adres ve tüzel kişilik bilgisi yok; bu en ciddi güven açığı.
          Değerler Genel Müdür'den 2026-09-22'de geldi ve blok açıldı (docs/decisions/010).
          Aynı blok on iki sayfada birebir aynıdır: biri değişirse hepsi değişmelidir.
-         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+908501234567) — telefon uygulaması böyle bekler. -->
+         Telefon bağlantısı BOŞLUKSUZ yazılır (tel:+905304515816) — telefon uygulaması böyle bekler. -->
     <div class="kunye">
       <p class="kunye-ad">OtelDijital Yazılım Teknolojileri A.Ş.</p>
       <p class="kunye-satir">
-        <a class="kunye-tel" href="tel:+908501234567">+90 850 123 45 67</a>
+        <a class="kunye-tel" href="tel:+905304515816">0530 451 58 16</a>
+        <span class="kunye-ayrac" aria-hidden="true">·</span>
+        <a href="mailto:info@oteldijital.com">info@oteldijital.com</a>
         <span class="kunye-ayrac" aria-hidden="true">·</span>
         <span>Kayseri, Türkiye</span>
-        <span class="kunye-ayrac" aria-hidden="true">·</span>
-        <span>Kayseri VD · 1234567890</span>
       </p>
     </div>
 

@@ -22,17 +22,19 @@
   var SONUC_GECIKMESI_MS = 1600;
 
   // kalin: satırın kalın yazılan başı · kuyruk: devamı
+  // Her satır uygulamada gerçekten olan bir akıştır (otel-backend README). Uygulamada olmayan
+  // bir şey (ör. misafir puanı, kilo farkı) buraya yazılmaz.
   var olaylar = [
-    { ikon: '🧹', kalin: 'Oda 204', kuyruk: ' temizlendi', kim: 'Ayşe · kat görevlisi', rozet: '✓ Hazır', tur: 'tamam' },
-    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · 30 dk hedef', rozet: 'Teknisyene atandı', tur: 'atandi' },
-    { ikon: '📦', kalin: '7,5 Kg domates', kuyruk: ' teslim alındı', kim: 'Fatura fotoğrafı eklendi', rozet: '✓ Kayıtta', tur: 'tamam' },
-    { ikon: '💬', kalin: 'Oda 309', kuyruk: ' misafiri 2 yıldız verdi', kim: '"Oda soğuktu"', rozet: 'Müdüre bildirildi', tur: 'uyari' },
-    { ikon: '🧺', kalin: 'Oda 511', kuyruk: ' için 2 havlu istendi', kim: 'Müdür onayı bekliyor', rozet: 'Onay bekliyor', tur: 'atandi' },
-    { ikon: '🐜', kalin: 'Oda 122', kuyruk: ' böcek bildirimi', kim: 'Acil · fotoğraflı', rozet: 'Teknisyen yolda', tur: 'uyari' },
-    { ikon: '✅', kalin: 'Musluk arızası', kuyruk: ' çözüldü', kim: 'Mehmet · 24 dakikada', rozet: '✓ Çözüldü', tur: 'tamam' },
-    { ikon: '⚖️', kalin: '2 Kg eksik', kuyruk: ' geldi — 10 Kg onaylanmıştı', kim: 'Kanıt fotoğrafı eklendi', rozet: 'Müdüre bildirildi', tur: 'uyari' },
-    { ikon: '🔑', kalin: 'Yeni personel', kuyruk: ' eklendi', kim: 'Zeynep · depo görevlisi', rozet: '✓ Tanımlandı', tur: 'tamam' },
-    { ikon: '🛏️', kalin: 'Oda 402', kuyruk: ' hazır, misafir bekleniyor', kim: 'Vardiya · 14:05', rozet: '✓ Hazır', tur: 'tamam' }
+    { ikon: '🧹', kalin: 'Oda 204', kuyruk: ' temizlendi', kim: 'Ayşe · kat görevlisi', rozet: 'Denetim bekliyor', tur: 'atandi' },
+    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · acil · 30 dk', rozet: 'Teknik servise düştü', tur: 'atandi' },
+    { ikon: '✅', kalin: 'Oda 204', kuyruk: ' denetimden geçti', kim: 'Kat şefi onayladı', rozet: '✓ Satışa hazır', tur: 'tamam' },
+    { ikon: '📦', kalin: '20 havlu, 50 terlik', kuyruk: ' istendi', kim: 'Kat arabası · depo talebi', rozet: 'Depoya düştü', tur: 'atandi' },
+    { ikon: '⏰', kalin: 'Musluk arızası', kuyruk: ' süresini aştı', kim: 'Oda 305 · 2 saat geçti', rozet: 'Yönetime bildirildi', tur: 'uyari' },
+    { ikon: '🛒', kalin: 'Sebze siparişi', kuyruk: ' onaylandı', kim: 'Tedarikçiye WhatsApp ile gitti', rozet: '✓ İletildi', tur: 'tamam' },
+    { ikon: '🚐', kalin: 'Havalimanı transferi', kuyruk: ' yola çıktı', kim: 'Oda 402 · şoför Ali', rozet: '✓ Yolda', tur: 'tamam' },
+    { ikon: '🚫', kalin: 'Oda 307', kuyruk: ' temizlenemedi', kim: 'Rahatsız etmeyin işaretli', rozet: 'Kat şefine bildirildi', tur: 'uyari' },
+    { ikon: '🔑', kalin: 'Yeni personel', kuyruk: ' eklendi', kim: 'Zeynep · depo sorumlusu', rozet: '✓ Tanımlandı', tur: 'tamam' },
+    { ikon: '🛏️', kalin: 'Oda 105', kuyruk: ' misafir girişi yapıldı', kim: 'Resepsiyon · 14:05', rozet: '✓ Dolu', tur: 'tamam' }
   ];
 
   var sira = 0;
