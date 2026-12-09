@@ -220,7 +220,7 @@ Alan adları Genel Müdür tarafından onaylandı (2026-09-16). Sayfalardaki ba�
 2026-12-08'den beri: "Giriş Yap" (üst çubuk ve alt bölüm) `https://panel.oteldijital.com/login` adresine, "Ücretsiz Deneme İsteyin" ve "Teklif/Bilgi" düğmeleri `/iletisim` sayfasına gider. E-posta adresi `info@oteldijital.com`'dur.
 
 **İletişim artık tek kanal değil** (denetim · Madde 2 · `docs/decisions/010`): on iki sayfanın alt
-bölümünde kurumsal künye (ticari ünvan · telefon · şehir) görünür; `/iletisim` sayfasında Ara, WhatsApp ve
+bölümünde kurumsal künye (marka · telefon · şehir) görünür; şirket henüz kurulmadığı için ticari unvan yazılmaz (2026-12-09); `/iletisim` sayfasında Ara, WhatsApp ve
 E-posta düğmeleri vardır. Telefon bağlantısı boşluksuz yazılır (`tel:+905304515816`), WhatsApp
 adresinde `+` ve boşluk yoktur (`wa.me/905304515816`). Vergi dairesi satırı yer tutucuydu, kaldırıldı.
 Künye bloğu on iki dosyada birebir aynıdır: biri değişirse hepsi değişmelidir.
