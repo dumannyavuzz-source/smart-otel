@@ -27,7 +27,7 @@ const KLASOR = path.join(__dirname, '..', 'vitrin');
 // Ziyaretçinin metninde asla görünmemesi gereken izler.
 const IZLER = [
   '<!--', '-->',
-  'etkilesim.js', 'hareket.js', 'olcum.js', 'ayarlar.js', 'stil.css', 'vercel.json',
+  'etkilesim.js', 'hareket.js', 'ayarlar.js', 'stil.css', 'vercel.json',
   'docs/decisions', 'docs/security', 'Genel Müdür kararı', 'denetim · Madde',
   'yer tutucu', 'TODO',
 ];
@@ -45,11 +45,9 @@ const IMZALAR = {
 };
 
 // Yerel dosya olmayan adresler: dış bağlantı, e-posta, telefon, sayfa içi çapa, gömülü veri.
-// /istatistik/ altı Vercel tarafından sağlayıcıya yönlendirilir (vercel.json), diskte dosyası yoktur.
 // ayarlar.js dağıtımda üretilir (ayarlar-uret.sh) ve git'e girmez; bu yüzden yokluğu sorun değildir.
 function yerelDosyaMi(adres) {
   if (/^(https?:|mailto:|tel:|data:|#)/i.test(adres)) return false;
-  if (adres.startsWith('/istatistik/')) return false;
   if (adres.replace('/', '') === 'ayarlar.js') return false;
   return DOSYA_UZANTILARI.some((u) => adres.split('?')[0].endsWith(u));
 }

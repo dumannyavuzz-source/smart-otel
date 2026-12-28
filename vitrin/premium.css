@@ -148,3 +148,6 @@
 .iletisim-dugmeler h3 { margin: 8px 0 8px; }
 .iletisim-dugmeler p { margin: 0 0 12px; }
 .iletisim-dugmeler .dugme { display: flex; width: 100%; justify-content: center; text-align: center; }
+
+/* Yasal metinlerde alt başlık: ana başlıktan belirgin biçimde küçük. */
+.yasal-govde h3 { margin: 24px 0 8px; font-family: Inter, sans-serif; font-size: 1.05rem; font-weight: 600; line-height: 1.4; }

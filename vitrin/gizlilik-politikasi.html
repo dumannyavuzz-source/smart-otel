@@ -70,7 +70,7 @@
     <div class="yasal-govde">
       <p class="etiket">Yasal metin</p>
       <h1>Ziyaretçi gizliliği.</h1>
-      <p class="yasal-tarih">Son güncelleme: 8 Aralık 2026</p>
+      <p class="yasal-tarih">Son güncelleme: 28 Aralık 2026</p>
 
       <p>
         Ziyaretçi gizliliğini sonradan eklenen bir özellik değil, <b>tasarımın başlangıcı</b>
@@ -79,22 +79,31 @@
 
       <h2>Çerez kullanmıyoruz</h2>
       <p>
-        Sitemizde ziyaretçi sayımı için <b>çerez (cookie) kullanmayan</b>, KVKK ile uyumlu bağımsız
-        bir ölçüm altyapısı çalışır. Tarayıcınıza hiçbir çerez yazılmaz; bu yüzden karşınıza bir
-        "çerezleri kabul edin" kutusu da çıkmaz.
+        Bu sitede çerez (cookie) ve ziyaretçi sayacı yoktur. Tarayıcınıza hiçbir çerez yazılmaz;
+        bu yüzden karşınıza bir "çerezleri kabul edin" kutusu da çıkmaz.
       </p>
 
-      <h2>Üçüncü taraflara bağlanmıyoruz</h2>
+      <h2>Başka sitelere bağlanmıyoruz</h2>
       <p>
         Sayfa açılırken tarayıcınız bizim alan adımız dışında <b>hiçbir adrese bağlanmaz.</b> Yazı
-        tipleri, stil dosyası, betikler — hepsi kendi sunucumuzdan gelir. Ziyaretçi sayacı da kendi
-        alan adımız üzerinden geçer. Yani siteyi gezdiğinizden başka bir şirketin haberi olmaz.
+        tipleri, stil dosyası, betikler — hepsi aynı yerden gelir.
+      </p>
+      <p>
+        Siteyi internette yayında tutan hizmet sağlayıcımız Vercel'dir. Her internet sitesinde olduğu
+        gibi, sayfayı size gönderebilmek için IP adresiniz bu sağlayıcıya ulaşır.
       </p>
 
       <h2>Sizi profillemiyoruz</h2>
       <p>
         Tarayıcı geçmişiniz izlenmez. Cihazınız parmak izi çıkarılarak tanınmaya çalışılmaz.
         Reklam için hiçbir profil oluşturulmaz ve siteler arası takip yapılmaz.
+      </p>
+
+      <h2>Uygulamada hesap açarsanız</h2>
+      <p>
+        Otel uygulamamız ayrı bir adrestedir: <b>panel.oteldijital.com</b>. Orada hesap açanların
+        hangi bilgilerini aldığımız ve bu bilgilerin nerede durduğu
+        <a href="/kvkk">KVKK Aydınlatma Metni</a> sayfasında yazılıdır.
       </p>
 
       <h2>Bize yazdığınız bilgiler</h2>
@@ -175,12 +184,5 @@
 <script src="ayarlar.js" defer></script>
 <script src="hareket.js" defer></script>
 <script src="etkilesim.js" defer></script>
-<!-- ===== ZİYARETÇİ ÖLÇÜMÜ (denetim · Madde 5 · docs/decisions/013-analitik.md) =====
-     Çerez yok, kişisel veri yok, ÜÇÜNCÜ PARTİ İSTEK YOK. Sayaç betiği de olay bildirimi de
-     kendi alan adımızdan geçer; Vercel /istatistik/ altını sağlayıcıya yönlendirir
-     (depo kökündeki vercel.json · rewrites). Bu sayede CSP'ye tek karakter eklenmedi.
-     data-host-url kanonik host olmalıdır — yanlış host yazılırsa olaylar sessizce kaybolur. -->
-<script defer src="/istatistik/script.js" data-website-id="a1b2c3d4-e5f6-7890-abcd-ef1234567890" data-host-url="https://www.oteldijital.com/istatistik"></script>
-<script src="/olcum.js" defer></script>
 </body>
 </html>
