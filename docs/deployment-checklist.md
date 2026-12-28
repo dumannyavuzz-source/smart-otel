@@ -190,10 +190,7 @@ Vitrin ayrı bir Vercel projesidir; uygulamayla ortak kodu yoktur (`vitrin/READM
       her sayfanın `canonical` değeri `www` ile başlamalı. Google Rich Results Test ile `/`,
       `/dijital-vitrin`, `/teknolojik-altyapi`, `/fiyatlandirma` ve `/iletisim` hatasız geçmeli.
       Search Console'da tercih edilen adres `www` görünmeli.
-- [ ] **6.13** **Ölçümü canlıda doğrula** (denetim · Madde 5 · `docs/decisions/013-analitik.md`):
-      Sayaç etiketi on iki sayfaya kondu (site kimliği 2026-09-22'de girildi). Canlıda: `oteldijital.com/istatistik/script.js` **200** dönmeli, panelde canlı trafik
-      görünmeli ve sekiz olay ayrı ayrı düşmeli. **CSP'ye dokunulmaz** — sayaç kendi alan adımızdan
-      sunulduğu için `script-src 'self'` olduğu gibi kalır; gevşetme gerekirse kurulum yanlıştır.
+- [x] **6.13** Ziyaretçi sayacı kaldırıldı; doğrulanacak bir şey yok (`docs/decisions/030-sayac-kaldirildi.md`).
 - [ ] **6.12** **Hata sayfalarını canlıda doğrula** (denetim · Madde 3 · `docs/decisions/011-hata-sayfalari.md`):
       Olmayan bir adres (`oteldijital.com/olmayan-sayfa-testi`) **markalı HTML** sayfa ve **HTTP 404** dönmeli.
       Yanıtta sağlayıcının ham metni, sunucu bölgesi ya da istek kimliği görünmemeli.

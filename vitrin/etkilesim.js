@@ -209,7 +209,7 @@
       }, sakin ? 0 : 350);
     }
 
-    // Ölçüm haberleri: bu dosya yalnızca "oldu" der, sayan taraf olcum.js'dir.
+    // Ölçüm haberleri: bugün dinleyen yok; sayaç geri gelirse kullanılır (karar 030).
     // Ayrı tutulmasının sebebi: ölçüm kalksa bile formun işleyişi hiç değişmesin.
     function haberVer(ad) {
       try { document.dispatchEvent(new CustomEvent('oteldijital:' + ad)); } catch (e) { /* eski tarayıcı */ }

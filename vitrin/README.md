@@ -179,7 +179,7 @@ eklenmedi). Boru hattı vitrin sayfasıyla denendi: 780×1688, 62 KB.
 - **Sayfada adı geçen her dosya yerinde mi?** (karar 027) Aynı betik ikinci bir denetim yapar: `<picture>`
   seçtiği dosyayı bulamazsa bir alttakine **düşmez**, ziyaretçi kırık görsel görür. Bu yüzden her `src`,
   `srcset` ve `href` hedefi diskte aranır, uzantısıyla içeriği karşılaştırılır. Dağıtımda üretilen
-  `ayarlar.js` ile sağlayıcıya yönlendirilen `/istatistik/` bu denetimin dışındadır.
+  `ayarlar.js` bu denetimin dışındadır.
 - **Kaynak notu sızıntısı taranır** (karar 024–025): bir HTML yorumunun açılış satırı silinirse iç notumuz
   ziyaretçiye düz metin olarak görünür — bu bir kez canlıda yaşandı. Tarama artık elle değil betikle yapılır:
   `node araclar/kaynak-notu-taramasi.js`. Sayfaların GÖRÜNEN metninde `-->`, `<!--`, `etkilesim.js`,
@@ -225,9 +225,11 @@ E-posta düğmeleri vardır. Telefon bağlantısı boşluksuz yazılır (`tel:+9
 adresinde `+` ve boşluk yoktur (`wa.me/905304515816`). Vergi dairesi satırı yer tutucuydu, kaldırıldı.
 Künye bloğu on iki dosyada birebir aynıdır: biri değişirse hepsi değişmelidir.
 
-**Ziyaretçi ölçümü açıktır** (denetim · Madde 5 · `docs/decisions/013`): her sayfanın sonunda iki
-satır vardır — sayaç betiği ve `olcum.js`. İkisi de kendi alan adımızdan geçer, çerez kullanmaz ve
-üçüncü parti istek yapmaz; bu yüzden CSP'ye hiçbir ekleme gerekmedi.
+**Ziyaretçi ölçümü yoktur** (`docs/decisions/030`): sayaç 2026-12-28'de kaldırıldı. Geri gelirse önce
+gizlilik ve çerez sayfaları güncellenir.
+
+**KVKK ya da kullanım şartları değişirse** uygulamadaki sürüm tarihi de aynı gün değişir
+(otel-backend · `src/lib/legal.ts`); kaydolan kişi hangi metni onayladıysa o tarih saklanır.
 
 **İletişim formu Ortak Beyin'e yazar.** Form yalnızca İletişim sayfasındadır (`/iletisim`) — ikinci bir kopyası yoktur.
 "Gönder" mesajı Supabase'deki `iletisim_formu` tablosuna bırakır; sayfa yenilenmez, alanların yerini onay ekranı alır.
