@@ -189,8 +189,8 @@
         <div class="operasyon-yazi">
           <h3>Arıza ve görev: hızlı müdahale, kesintisiz hizmet.</h3>
           <p>
-            Arıza bildirimi ilgili birimin iş emri listesine düşer. Acil işte 30 dakika, normalde 2 saat
-            sayar. Süre aşılırsa yönetime telefon bildirimi gider.
+            Arıza bildirimi önce yöneticiye ve resepsiyona düşer; onlar teknik servisten birine iletir.
+            Süre iletilince başlar: acil işte 30 dakika, normalde 2 saat. Süre aşılırsa yönetime telefon bildirimi gider.
           </p>
         </div>
       </li>
@@ -219,7 +219,7 @@
         <span class="hizmet-no">02</span>
         <div>
           <h3>Misafir istekleri</h3>
-          <p>Misafir resepsiyonu arayınca havlu, yastık, su ya da klima isteği tek dokunuşla ilgili birime düşer.</p>
+          <p>Misafir resepsiyonu arayınca havlu, yastık, su ya da klima isteği tek dokunuşla kayda geçer.</p>
         </div>
       </li>
       <li class="hizmet">
@@ -255,15 +255,15 @@
           <span class="hikaye-no">01</span>
           <h3>Bildir</h3>
           <p>
-            Personel odadaki QR etiketini okutur veya <b>Arıza bildir</b>'e dokunur.
-            İsterse fotoğraf ekler. Kimseyi telefonla aramaz.
+            Personel odadaki QR etiketini okutur veya <b>Sorun Bildir</b>'e dokunur.
+            Kısa bir not yazar, isterse fotoğraf ekler. Kimseyi telefonla aramaz.
           </p>
         </div>
         <div class="hikaye-gorsel" aria-hidden="true">
           <div class="mini">
             <div class="mini-ust"><b>Oda 118</b><span class="mini-etiket">Kat 1</span></div>
             <div class="mini-govde">
-              <span class="mini-buton mini-buton--secili">Arıza bildir</span>
+              <span class="mini-buton mini-buton--secili">Sorun Bildir</span>
               <span class="mini-buton">Fotoğraf ekle</span>
             </div>
           </div>
@@ -273,15 +273,15 @@
       <li class="hikaye-adim">
         <div class="hikaye-yazi">
           <span class="hikaye-no">02</span>
-          <h3>Ata</h3>
+          <h3>İlet</h3>
           <p>
-            Bildirim ilgili birime düşer ve o birimdekilere haber gider. Süre o an işlemeye başlar:
-            acil işte 30 dakika, normalde 2 saat.
+            Bildirim yöneticiye ve resepsiyona düşer. Sorunun türünü ve işi yapacak kişiyi seçip
+            iletirler. Süre o an işlemeye başlar: acil işte 30 dakika, normalde 2 saat.
           </p>
         </div>
         <div class="hikaye-gorsel" aria-hidden="true">
           <div class="mini">
-            <div class="mini-ust"><b>İş emri açıldı</b><span class="mini-etiket">Teknik servis</span></div>
+            <div class="mini-ust"><b>Bildirim iletildi</b><span class="mini-etiket">Teknik servis</span></div>
             <div class="mini-satir"><span class="mini-ikon">🔧</span><span>Klima arızası · Oda 118</span></div>
             <div class="mini-satir"><span class="mini-ikon">⏰</span><span>Acil</span><span class="mini-rozet">30 dk hedef</span></div>
           </div>
@@ -344,7 +344,7 @@
           <li><b>Görevler</b> ekranında kendisine verilen odaları görür.</li>
           <li>Temizliği yapar; isterse kontrol listesini işaretler.</li>
           <li><b>Tamamlandı</b>'ya bir kez dokunur; görev kapanır, oda satışa açılır.</li>
-          <li>Odaya girilemiyorsa <b>Yapılamadı</b>, bozuk bir şey varsa <b>Arıza bildir</b>.</li>
+          <li>Odaya girilemiyorsa <b>Yapılamadı</b>, bozuk bir şey varsa <b>Sorun Bildir</b>.</li>
         </ol>
         <p class="rol-not">Teknisyen aynı ekranda kendi işini <b>üstlenir</b> ve <b>kapatır</b>.</p>
 
@@ -353,7 +353,7 @@
           <div class="mini-govde">
             <span class="mini-buton mini-buton--yesil">Tamamlandı</span>
             <span class="mini-buton">Yapılamadı</span>
-            <span class="mini-buton">Arıza bildir</span>
+            <span class="mini-buton">Sorun Bildir</span>
           </div>
         </div>
       </article>
@@ -363,7 +363,7 @@
         <h3>Öncelikler tek bakışta.</h3>
         <ol class="rol-liste">
           <li><b>Odalar</b> — kaç oda hazır, kaçı temizlik bekliyor, kaçı hizmet dışı.</li>
-          <li><b>Açık işler</b> — açık teknik servis kayıtları ve süresi aşılanlar.</li>
+          <li><b>Açık işler</b> — iletilmeyi bekleyen bildirimler, açık teknik servis kayıtları, süresi aşılanlar.</li>
           <li><b>Kim temizledi</b> — seçilen gün kim, hangi odayı, saat kaçta temizledi.</li>
           <li><b>Personel</b> — departmanlar, kişi bazlı yetkiler; parola unutulursa yönetici yenisini verir.</li>
         </ol>
@@ -399,7 +399,7 @@
         </button>
         <button type="button" class="kesif-dugme" data-hedef="ariza" role="tab" id="sekme-ariza" aria-controls="ekran-ariza" aria-selected="false" tabindex="-1">
           <span class="kesif-no" aria-hidden="true">02</span>
-          <span class="kesif-yazi"><b>Arıza</b><small>Bildirim birime düşer</small></span>
+          <span class="kesif-yazi"><b>Arıza</b><small>Bildir · ilet · çöz</small></span>
         </button>
         <button type="button" class="kesif-dugme" data-hedef="gorev" role="tab" id="sekme-gorev" aria-controls="ekran-gorev" aria-selected="false" tabindex="-1">
           <span class="kesif-no" aria-hidden="true">03</span>
@@ -423,14 +423,14 @@
               <div class="ekran-govde">
                 <span class="ekran-buton ekran-buton--ana">Tamamlandı</span>
                 <span class="ekran-buton">Yapılamadı</span>
-                <span class="ekran-buton">Arıza bildir</span>
+                <span class="ekran-buton">Sorun Bildir</span>
               </div>
               <p class="ekran-not">Tek dokunuşla görev kapanır, oda satışa açılır.</p>
             </div>
 
             <div class="kesif-ekran" data-ekran="ariza" id="ekran-ariza" role="tabpanel" aria-labelledby="sekme-ariza" tabindex="0">
               <div class="uyg-ust">
-                <span class="akis-baslik">Arıza bildir</span>
+                <span class="akis-baslik">Sorun Bildir</span>
                 <span class="akis-otel">Oda 118</span>
               </div>
               <ol class="akis-liste">
@@ -441,11 +441,11 @@
                 </li>
                 <li class="olay">
                   <span class="olay-ikon" aria-hidden="true">🔧</span>
-                  <span class="olay-metin"><b>İş emri</b> açıldı<span class="olay-kim">Teknik servise düştü</span></span>
+                  <span class="olay-metin"><b>Resepsiyon</b> iletti<span class="olay-kim">Teknik servis · Mehmet</span></span>
                   <span class="rozet rozet--atandi">30 dk hedef</span>
                 </li>
               </ol>
-              <p class="ekran-not">Bildirim ilgili birime düşer; süre o an başlar.</p>
+              <p class="ekran-not">Bildirim yöneticiye ve resepsiyona düşer; iletilince süre başlar.</p>
             </div>
 
             <div class="kesif-ekran" data-ekran="gorev" id="ekran-gorev" role="tabpanel" aria-labelledby="sekme-gorev" tabindex="0">
@@ -506,7 +506,7 @@
         <figure class="ekran-kart">
           <picture>
             <img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" fetchpriority="high" decoding="async"
-                 alt="Kat görevlisinin Görevler ekranı: oda kartında Tamamlandı, Yapılamadı ve Arıza bildir düğmeleri." />
+                 alt="Kat görevlisinin Görevler ekranı: oda kartında Tamamlandı, Yapılamadı ve Sorun Bildir düğmeleri." />
           </picture>
           <figcaption>Kat görevlisi — kendi odaları, tek dokunuşla tamamlama.</figcaption>
         </figure>
@@ -522,7 +522,7 @@
             <img src="/gorseller/uygulama/is-emri.jpg" width="390" height="843" loading="lazy" decoding="async"
                  alt="Teknik servisin Görevler ekranı: acil klima arızası, kalan süre ve Üstlen düğmesi." />
           </picture>
-          <figcaption>İş emri — arıza bildirimi birime düşer, süre sayar.</figcaption>
+          <figcaption>İş emri — iletilen arıza teknisyenin telefonunda, süresi işliyor.</figcaption>
         </figure>
         <figure class="ekran-kart">
           <picture>
@@ -603,12 +603,14 @@
         </div>
         <div class="deger-yazi">
           <p>
-            Arıza bildirimi iş emrine döner, süre işlemeye başlar.
+            Arıza teknik servise iletildiği an süre işlemeye başlar.
             Süre aşılırsa yönetime <b>telefon bildirimi</b> gider.
           </p>
           <ul class="deger-liste">
             <li>Acil işte 30 dakika, normalde 2 saat</li>
             <li>Kim üstlendi, kim kapattı, ne kadar sürdü</li>
+            <li>30 dakika iletilmeyen bildirim için hatırlatma</li>
+            <li>Kapanan arıza sürüyorsa öncekine bağlı yeni iş; tekrar edenler ayrı listede</li>
             <li>Yapılamayan iş, nedeniyle birlikte bildirilir</li>
           </ul>
         </div>

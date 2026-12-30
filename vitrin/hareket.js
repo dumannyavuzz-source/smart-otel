@@ -26,9 +26,10 @@
   // bir şey (ör. misafir puanı, kilo farkı) buraya yazılmaz.
   var olaylar = [
     { ikon: '🧹', kalin: 'Oda 204', kuyruk: ' temizlendi', kim: 'Ayşe · kat görevlisi', rozet: '✓ Satışa hazır', tur: 'tamam' },
-    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · acil · 30 dk', rozet: 'Teknik servise düştü', tur: 'atandi' },
+    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · acil', rozet: 'Resepsiyona düştü', tur: 'atandi' },
     { ikon: '🛎️', kalin: 'Ek havlu', kuyruk: ' istendi', kim: 'Oda 212 · misafir isteği', rozet: 'Kat hizmetlerine düştü', tur: 'atandi' },
     { ikon: '⏰', kalin: 'Musluk arızası', kuyruk: ' süresini aştı', kim: 'Oda 305 · 2 saat geçti', rozet: 'Yönetime bildirildi', tur: 'uyari' },
+    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' iletildi', kim: 'Oda 118 · acil · 30 dk', rozet: 'Teknik servise iletildi', tur: 'atandi' },
     { ikon: '🚐', kalin: 'Havalimanı transferi', kuyruk: ' yola çıktı', kim: 'Oda 402 · şoför Ali', rozet: '✓ Yolda', tur: 'tamam' },
     { ikon: '🚫', kalin: 'Oda 307', kuyruk: ' temizlenemedi', kim: 'Rahatsız etmeyin işaretli', rozet: 'Yönetime bildirildi', tur: 'uyari' },
     { ikon: '🔑', kalin: 'Yeni personel', kuyruk: ' eklendi', kim: 'Zeynep · resepsiyon', rozet: '✓ Tanımlandı', tur: 'tamam' },
