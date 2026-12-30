@@ -140,18 +140,18 @@
         <div class="operasyon-gorsel" aria-hidden="true">
           <div class="mini">
             <div class="mini-ust"><b>Kat 2</b><span class="mini-etiket">08:40 · 6 oda</span></div>
-            <div class="mini-satir mini-satir--tamam"><span class="mini-oda">204</span><span>Denetimden geçti</span><span class="mini-rozet mini-rozet--yesil">satışa hazır</span></div>
+            <div class="mini-satir mini-satir--tamam"><span class="mini-oda">204</span><span>Temizlendi · Ayşe</span><span class="mini-rozet mini-rozet--yesil">satışa hazır</span></div>
             <div class="mini-satir mini-satir--aktif"><span class="mini-oda">205</span><span>Temizleniyor · Ayşe</span><span class="mini-rozet mini-rozet--sari">sürüyor</span></div>
             <div class="mini-satir"><span class="mini-oda">206</span><span>Çıkış yapıldı</span><span class="mini-rozet">temizlik bekliyor</span></div>
-            <div class="mini-satir"><span class="mini-oda">207</span><span>Rahatsız etmeyin</span><span class="mini-rozet">kat şefine bildirildi</span></div>
+            <div class="mini-satir"><span class="mini-oda">207</span><span>Rahatsız etmeyin</span><span class="mini-rozet">yönetime bildirildi</span></div>
           </div>
         </div>
         <div class="operasyon-yazi">
           <h3>Oda operasyonu: odalar her zaman hazır.</h3>
           <p>
-            Her odanın durumu tek listede durur: dolu, temizlik bekliyor, temiz, satışa hazır, hizmet dışı.
-            Görevli temizliği bitirince kat şefi denetler; geçen oda resepsiyona "satışa hazır" diye
-            haber verir. Resepsiyon odanın durumunu sormadan bilir.
+            Her odanın durumu tek listede durur: dolu, temizlik bekliyor, satışa hazır, hizmet dışı.
+            Görevli <b>Tamamlandı</b>'ya dokununca oda satışa açılır ve resepsiyona haber gider.
+            Odayı en son kimin, ne zaman temizlediği oda sayfasında yazar.
           </p>
         </div>
       </li>
@@ -341,17 +341,17 @@
         <p class="etiket">Personel nasıl kullanır?</p>
         <h3>Telefonunda yalnız kendi görevleri.</h3>
         <ol class="rol-liste">
-          <li><b>Görevlerim</b> ekranında kendisine verilen odaları görür.</li>
-          <li><b>Başla</b>'ya dokunur, temizliği yapar, kontrol listesini işaretler.</li>
-          <li><b>Bitirdim</b> der; oda kat şefinin denetimine gider.</li>
+          <li><b>Görevler</b> ekranında kendisine verilen odaları görür.</li>
+          <li>Temizliği yapar; isterse kontrol listesini işaretler.</li>
+          <li><b>Tamamlandı</b>'ya bir kez dokunur; görev kapanır, oda satışa açılır.</li>
           <li>Odaya girilemiyorsa <b>Yapılamadı</b>, bozuk bir şey varsa <b>Arıza bildir</b>.</li>
         </ol>
-        <p class="rol-not">Teknisyen iş emirleri listesinde işi <b>üstlenir</b> ve <b>kapatır</b>.</p>
+        <p class="rol-not">Teknisyen aynı ekranda kendi işini <b>üstlenir</b> ve <b>kapatır</b>.</p>
 
         <div class="mini" aria-hidden="true">
           <div class="mini-ust"><b>Oda 204</b><span class="mini-etiket">Kat 2 · 09:40</span></div>
           <div class="mini-govde">
-            <span class="mini-buton mini-buton--yesil">Başla</span>
+            <span class="mini-buton mini-buton--yesil">Tamamlandı</span>
             <span class="mini-buton">Yapılamadı</span>
             <span class="mini-buton">Arıza bildir</span>
           </div>
@@ -364,7 +364,7 @@
         <ol class="rol-liste">
           <li><b>Odalar</b> — kaç oda hazır, kaçı temizlik bekliyor, kaçı hizmet dışı.</li>
           <li><b>Açık işler</b> — açık teknik servis kayıtları ve süresi aşılanlar.</li>
-          <li><b>Denetim bekleyenler</b> — temizliği bitmiş, onay bekleyen odalar.</li>
+          <li><b>Kim temizledi</b> — seçilen gün kim, hangi odayı, saat kaçta temizledi.</li>
           <li><b>Personel</b> — departmanlar, kişi bazlı yetkiler; parola unutulursa yönetici yenisini verir.</li>
         </ol>
         <p class="rol-not">Süresi aşılan iş, eksik ve sorunlar ilgili kişilere telefon bildirimiyle gider.</p>
@@ -395,7 +395,7 @@
       <div class="kesif-dugmeler" role="tablist" aria-label="Uygulama ekranları">
         <button type="button" class="kesif-dugme" data-hedef="temizlik" role="tab" id="sekme-temizlik" aria-controls="ekran-temizlik" aria-selected="true" tabindex="0">
           <span class="kesif-no" aria-hidden="true">01</span>
-          <span class="kesif-yazi"><b>Temizlik</b><small>Başla · Bitirdim · Yapılamadı</small></span>
+          <span class="kesif-yazi"><b>Temizlik</b><small>Tamamlandı · Yapılamadı</small></span>
         </button>
         <button type="button" class="kesif-dugme" data-hedef="ariza" role="tab" id="sekme-ariza" aria-controls="ekran-ariza" aria-selected="false" tabindex="-1">
           <span class="kesif-no" aria-hidden="true">02</span>
@@ -421,11 +421,11 @@
                 <span class="akis-otel">Kat 2 · 09:40</span>
               </div>
               <div class="ekran-govde">
-                <span class="ekran-buton ekran-buton--ana">Başla</span>
+                <span class="ekran-buton ekran-buton--ana">Tamamlandı</span>
                 <span class="ekran-buton">Yapılamadı</span>
                 <span class="ekran-buton">Arıza bildir</span>
               </div>
-              <p class="ekran-not">Temizlik bitince "Bitirdim"; oda kat şefinin denetimine gider.</p>
+              <p class="ekran-not">Tek dokunuşla görev kapanır, oda satışa açılır.</p>
             </div>
 
             <div class="kesif-ekran" data-ekran="ariza" id="ekran-ariza" role="tabpanel" aria-labelledby="sekme-ariza" tabindex="0">
@@ -506,9 +506,9 @@
         <figure class="ekran-kart">
           <picture>
             <img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" fetchpriority="high" decoding="async"
-                 alt="Kat görevlisinin Görevlerim ekranı: oda kartında Başla, Yapılamadı ve Arıza bildir düğmeleri." />
+                 alt="Kat görevlisinin Görevler ekranı: oda kartında Tamamlandı, Yapılamadı ve Arıza bildir düğmeleri." />
           </picture>
-          <figcaption>Kat görevlisi — kendi odaları ve üç net işlem.</figcaption>
+          <figcaption>Kat görevlisi — kendi odaları, tek dokunuşla tamamlama.</figcaption>
         </figure>
         <figure class="ekran-kart">
           <picture>
@@ -520,7 +520,7 @@
         <figure class="ekran-kart">
           <picture>
             <img src="/gorseller/uygulama/is-emri.jpg" width="390" height="843" loading="lazy" decoding="async"
-                 alt="Teknik servisin iş emirleri ekranı: acil klima arızası, kalan süre ve Üstlen düğmesi." />
+                 alt="Teknik servisin Görevler ekranı: acil klima arızası, kalan süre ve Üstlen düğmesi." />
           </picture>
           <figcaption>İş emri — arıza bildirimi birime düşer, süre sayar.</figcaption>
         </figure>
@@ -581,16 +581,16 @@
       <li class="deger">
         <div class="deger-bas">
           <span class="deger-no">02</span>
-          <h3>Temizlik Denetimi</h3>
+          <h3>Kim Temizledi?</h3>
         </div>
         <div class="deger-yazi">
           <p>
-            Görevli bitirdiğini söyler, kat şefi denetler. Denetimden geçmeyen oda aynı kişiye
-            <b>notla birlikte</b> yeniden açılır; geçen oda resepsiyona haber verir.
+            Her odada son temizleyenin adı ve saati yazar. Yönetici gün ve kişi seçip listeyi görür;
+            bir sorun varsa temizliğe <b>not</b> ekler, not görevliye bildirim olarak gider.
           </p>
           <ul class="deger-liste">
-            <li>Kontrol listesi ve odaya bırakılan malzeme</li>
-            <li>Eksik madde kat şefine bildirilir</li>
+            <li>Kattaki bekleyen odaları tek düğmeyle atama</li>
+            <li>İsteğe bağlı kontrol listesi; eksik madde yönetime bildirilir</li>
             <li>Başlanmayan temizlik için hatırlatma</li>
           </ul>
         </div>
