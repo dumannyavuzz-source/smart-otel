@@ -363,7 +363,7 @@
         <h3>Öncelikler tek bakışta.</h3>
         <ol class="rol-liste">
           <li><b>Odalar</b> — kaç oda hazır, kaçı temizlik bekliyor, kaçı hizmet dışı.</li>
-          <li><b>Açık işler</b> — iletilmeyi bekleyen bildirimler, açık teknik servis kayıtları, süresi aşılanlar.</li>
+          <li><b>Açık işler</b> — iletilmeyi bekleyen bildirimler, açık teknik servis kayıtları, süresi aşılanlar. Sayıya dokununca listesi açılır.</li>
           <li><b>Kim temizledi</b> — seçilen gün kim, hangi odayı, saat kaçta temizledi.</li>
           <li><b>Personel</b> — departmanlar, kişi bazlı yetkiler; parola unutulursa yönetici yenisini verir.</li>
         </ol>
@@ -475,12 +475,12 @@
                 </li>
                 <li class="olay">
                   <span class="olay-ikon" aria-hidden="true">🚐</span>
-                  <span class="olay-metin"><b>Yola çıktı</b><span class="olay-kim">Şoför Ali</span></span>
+                  <span class="olay-metin"><b>Misafir alındı</b><span class="olay-kim">Şoför Ali</span></span>
                   <span class="rozet rozet--tamam">✓</span>
                 </li>
                 <li class="olay">
-                  <span class="olay-ikon" aria-hidden="true">🧳</span>
-                  <span class="olay-metin"><b>Misafir alındı</b><span class="olay-kim">Havalimanı</span></span>
+                  <span class="olay-ikon" aria-hidden="true">🏨</span>
+                  <span class="olay-metin"><b>Tamamlandı</b><span class="olay-kim">Otele varınca</span></span>
                   <span class="rozet rozet--atandi">bekliyor</span>
                 </li>
               </ol>
@@ -494,7 +494,7 @@
   </section>
 
   <!-- ===================== GERÇEK EKRANLAR =====================
-       Dört görsel uygulamanın kendisinden alındı (gorseller/uygulama/README.md, 2026-12-30). -->
+       Dört görsel uygulamanın kendisinden alındı (gorseller/uygulama/README.md, 2026-12-31). -->
   <section class="kolon bolum" id="ekranlar">
     <p class="etiket">Gerçekten nasıl görünüyor?</p>
     <h2>Personelin telefonunda tam olarak bu var.</h2>
@@ -513,14 +513,14 @@
         <figure class="ekran-kart">
           <picture>
             <img src="/gorseller/uygulama/kumanda.jpg" width="390" height="843" fetchpriority="high" decoding="async"
-                 alt="Yöneticinin ana sayfası: hazır oda, temizlik bekleyen oda ve açık teknik servis sayıları, altında oda durumu listesi." />
+                 alt="Yöneticinin ana sayfası: bekleyen görevler, iletilmeyi bekleyen bildirimler, açık teknik servis işleri, hazır ve temizlik bekleyen odalar sayı kartları hâlinde." />
           </picture>
           <figcaption>Yönetim — öncelikler tek bakışta.</figcaption>
         </figure>
         <figure class="ekran-kart">
           <picture>
             <img src="/gorseller/uygulama/is-emri.jpg" width="390" height="843" loading="lazy" decoding="async"
-                 alt="Teknik servisin Görevler ekranı: acil klima arızası, kalan süre ve Üstlen düğmesi." />
+                 alt="Teknik servisin Görevler ekranı: acil klima arızası, kalan süre, Üstlen ve Çözüldü düğmeleri." />
           </picture>
           <figcaption>İş emri — iletilen arıza teknisyenin telefonunda, süresi işliyor.</figcaption>
         </figure>
