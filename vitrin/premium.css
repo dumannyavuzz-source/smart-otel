@@ -61,7 +61,6 @@
 .urun-ornek-notu { margin-top: 24px; font-size: .8125rem; color: var(--gri); line-height: 1.6; }
 .urun-vitrini-sahne { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(20px, 3vw, 56px); padding: 28px; background: linear-gradient(135deg,var(--kasmir-0),var(--cizgi)); border: 1px solid var(--kasmir-0); border-radius: 14px; align-items: start; }
 .urun-onizleme { --ekran-genisligi: clamp(210px, calc((100svh - 410px) * .462), 310px); margin: 0; min-width: 0; display: flex; flex-direction: column; align-items: center; }
-.urun-onizleme--yonetim { padding-top: 24px; }
 .urun-ekran-etiketi { display: flex; flex-direction: column; gap: 8px; margin-bottom: 20px; width: var(--ekran-genisligi); max-width: 100%; }
 .urun-ekran-etiketi span { font: .8125rem var(--veri-yazi); letter-spacing: .12em; color: var(--gri); }
 .urun-ekran-etiketi b { font-family: var(--baslik-yazi); font-size: clamp(1.3rem, 1.8vw, 2rem); font-weight: 500; }
@@ -135,7 +134,6 @@
   .urun-vitrini h2 { font-size: 3.3rem; }
   .urun-rolleri { grid-template-columns: 1fr; gap: 0; }
   .urun-vitrini-sahne { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 40px; }
-  .urun-onizleme--yonetim { padding-top: 0; }
   .urun-ekran-etiketi b { font-size: 1.75rem; }
   .urun-onizleme figcaption { margin-top: 16px; }
   #ekranlar:not(.urun-vitrini) .ekran-kart { padding: 12px; }
