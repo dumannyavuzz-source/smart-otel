@@ -1,14 +1,32 @@
-// dokunma-simgesi.png: 180×180, grafit zemin üstünde şampanya kare (simge.svg ile aynı oran: 24/64).
+// dokunma-simgesi.png: 180×180, koyu yeşil zemin üstünde altın anahtar (simge.svg ile aynı çizim).
 // Kütüphane yok; PNG elle yazılır (zlib Node'un içinde).
 const zlib = require('zlib'), fs = require('fs');
-const N = 180, zemin = [0x23, 0x23, 0x1f], kare = [0xc3, 0xa7, 0x7d];
-const bas = Math.round(N * 20 / 64), son = Math.round(N * 44 / 64);
+const N = 180, zemin = [0x14, 0x39, 0x2b], altin = [0xc3, 0x93, 0x36], krem = [0xf9, 0xf7, 0xf3];
+const OLCEK = 0.95, ALT = 4;                                  // ALT: kenar yumuşatma örneği (eksen başına)
+const KARELER = [[257, 330], [257, 388], [315, 388]];         // anahtarın dişleri: 46 birimlik kareler
+// Logonun 512 birimlik çizimindeki noktanın rengi
+const renk = (x, y) => {
+  const halka = Math.hypot(x - 224, y - 176);
+  if (halka >= 63 && halka <= 105) return altin;
+  if (Math.abs(x - 224) <= 21 && y >= 268 && y <= 419) return altin;
+  if (Math.hypot(x - 224, y - 419) <= 21) return altin;
+  for (const [sol, ust] of KARELER) {
+    const dx = Math.max(sol + 6 - x, 0, x - (sol + 40)), dy = Math.max(ust + 6 - y, 0, y - (ust + 40));
+    if (Math.hypot(dx, dy) <= 6) return krem;
+  }
+  return zemin;
+};
 const ham = Buffer.alloc((N * 3 + 1) * N);
 for (let y = 0; y < N; y++) {
   ham[y * (N * 3 + 1)] = 0;                                   // filtre: yok
   for (let x = 0; x < N; x++) {
-    const r = (x >= bas && x < son && y >= bas && y < son) ? kare : zemin;
-    ham.set(r, y * (N * 3 + 1) + 1 + x * 3);
+    const t = [0, 0, 0];
+    for (let i = 0; i < ALT * ALT; i++) {
+      const bx = (x + (i % ALT + 0.5) / ALT) / N, by = (y + (Math.floor(i / ALT) + 0.5) / ALT) / N;
+      const r = renk(240 + (bx - 0.5) * 512 / OLCEK, 255.5 + (by - 0.5) * 512 / OLCEK);
+      for (let c = 0; c < 3; c++) t[c] += r[c];
+    }
+    ham.set(t.map((v) => Math.round(v / (ALT * ALT))), y * (N * 3 + 1) + 1 + x * 3);
   }
 }
 const crcTablo = [...Array(256)].map((_, n) => { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; return c >>> 0; });

@@ -266,11 +266,11 @@ a { color: inherit; }
   font-size: 0.95rem;
 }
 
-/* Marka işareti: küçük şampanya kare, parlama yok */
+/* Marka işareti: anahtar logosu. Halkası "O" harfi, dişleri dijital kareler. */
 .marka-isaret {
-  width: 8px;
-  height: 8px;
-  background: var(--bronz);
+  width: 19px;
+  height: 28px;
+  background: url('logo.svg') center / contain no-repeat;
   flex: none;
 }
 
