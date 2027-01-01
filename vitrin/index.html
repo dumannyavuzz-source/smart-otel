@@ -11,7 +11,7 @@
 <!-- Arama motorları ve paylaşım kartları (Aşama 16). Adres: docs/deployment-checklist.md · 6.2 -->
 <link rel="canonical" href="https://www.oteldijital.com/" />
 <meta name="robots" content="index, follow" />
-<meta name="theme-color" content="#f9f8f6" />
+<meta name="theme-color" content="#f9f7f3" />
 <link rel="icon" href="simge.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="dokunma-simgesi.png" />
 
@@ -165,22 +165,22 @@
 
           <ol class="akis-liste" id="akisListesi">
             <li class="olay">
-              <span class="olay-ikon" aria-hidden="true">🧹</span>
+              <span class="olay-ikon" aria-hidden="true"><svg class="simge" aria-hidden="true"><use href="/simgeler.svg#supurge"></use></svg></span>
               <span class="olay-metin"><b>Oda 204</b> temizlendi<span class="olay-kim">Ayşe · kat görevlisi</span></span>
-              <span class="rozet rozet--tamam">✓ Satışa hazır</span>
+              <span class="rozet rozet--tamam">Satışa hazır</span>
             </li>
             <li class="olay">
-              <span class="olay-ikon" aria-hidden="true">🔧</span>
+              <span class="olay-ikon" aria-hidden="true"><svg class="simge" aria-hidden="true"><use href="/simgeler.svg#anahtar"></use></svg></span>
               <span class="olay-metin"><b>Klima arızası</b> bildirildi<span class="olay-kim">Oda 118 · acil</span></span>
               <span class="rozet rozet--atandi">Resepsiyona düştü</span>
             </li>
             <li class="olay">
-              <span class="olay-ikon" aria-hidden="true">🛎️</span>
+              <span class="olay-ikon" aria-hidden="true"><svg class="simge" aria-hidden="true"><use href="/simgeler.svg#istek"></use></svg></span>
               <span class="olay-metin"><b>Ek havlu</b> istendi<span class="olay-kim">Oda 212 · misafir isteği</span></span>
               <span class="rozet rozet--atandi">Kat hizmetlerine düştü</span>
             </li>
             <li class="olay">
-              <span class="olay-ikon" aria-hidden="true">⏰</span>
+              <span class="olay-ikon" aria-hidden="true"><svg class="simge" aria-hidden="true"><use href="/simgeler.svg#saat"></use></svg></span>
               <span class="olay-metin"><b>Musluk arızası</b> süresini aştı<span class="olay-kim">Oda 305 · 2 saat geçti</span></span>
               <span class="rozet rozet--uyari">Yönetime bildirildi</span>
             </li>
@@ -232,7 +232,7 @@
         <span class="alan-no">01</span>
         <div>
           <h3>Oda operasyonu</h3>
-          <p>Her odanın durumu tek listede: dolu, temizlik bekliyor, temiz, satışa hazır, hizmet dışı.</p>
+          <p>Her odanın durumu tek listede: dolu, temizlik bekliyor, satışa hazır, hizmet dışı.</p>
         </div>
       </li>
       <li class="alan-ozet">
@@ -246,7 +246,7 @@
         <span class="alan-no">03</span>
         <div>
           <h3>Arıza ve görev</h3>
-          <p>Arıza bildirimi yöneticiye ve resepsiyona düşer, onlar teknik servise iletir. Süre o an başlar: acil işte 30 dakika, normalde 2 saat.</p>
+          <p>Temizlikte bulunan arıza doğrudan teknik servise gider; diğer bildirimleri yönetici ya da resepsiyon iletir. Süre o an başlar: acil işte 30 dakika, normalde 2 saat.</p>
         </div>
       </li>
     </ol>
@@ -260,7 +260,7 @@
         <h2 id="urun-ekranlari-baslik">Sahada <span class="vurgu">sade.</span><br />Yönetimde <span class="vurgu">net.</span></h2>
         <p class="urun-vitrini-giris">Herkes kendi işine odaklanır. Aynı operasyon, her rol için anlaşılır bir ekrana dönüşür.</p>
         <ol class="urun-rolleri">
-          <li><span class="urun-rol-no">01</span><div><h3>Personelin elinde</h3><p>Görevini başlat ve bitir. Yapamıyorsan "Yapılamadı" de, sorunu kısa bir notla bildir.</p></div></li>
+          <li><span class="urun-rol-no">01</span><div><h3>Personelin elinde</h3><p>Kapıdaki QR'ı okut, temizlik başlasın; bitince tek düğmeye dokun. Arıza bulursan teknik servise ilet.</p></div></li>
           <li><span class="urun-rol-no">02</span><div><h3>Müdürün önünde</h3><p>Hazır odaları, temizlik bekleyenleri ve açık arızaları tek ekranda gör.</p></div></li>
         </ol>
         <a class="dugme urun-incele" href="/ic-operasyon">OtelDijital’i keşfedin <span aria-hidden="true">↗</span></a>
@@ -269,8 +269,8 @@
       <div class="urun-vitrini-sahne">
         <figure class="urun-onizleme urun-onizleme--saha">
           <div class="urun-ekran-etiketi"><span>01 / SAHA</span><b>Kat hizmetleri</b></div>
-          <div class="urun-cihaz"><img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" loading="lazy" decoding="async" alt="Kat görevlisinin Görevler ekranı: 101 numaralı oda için Tamamlandı, Yapılamadı ve Sorun Bildir düğmeleri." /></div>
-          <figcaption>Bir oda. Üç net işlem.</figcaption>
+          <div class="urun-cihaz"><img src="/gorseller/uygulama/kat-gorevlisi.jpg" width="390" height="843" loading="lazy" decoding="async" alt="Kat görevlisinin Görevler ekranı: temizliği süren 101 numaralı oda için Temizlik tamamlandı, Teknik servise ilet, Yapılamadı ve Sorun Bildir düğmeleri; altında temizlik bekleyen odaların ortak listesi." /></div>
+          <figcaption>Başlat. Tamamla. Gerekirse ilet.</figcaption>
         </figure>
         <figure class="urun-onizleme urun-onizleme--yonetim">
           <div class="urun-ekran-etiketi"><span>02 / YÖNETİM</span><b>Müdür paneli</b></div>
@@ -294,7 +294,7 @@
     <ul class="sorunlar">
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>"Klima bozuk" koridorda söylenir. Söyleyen eve gider, kimse hatırlamaz.</p>
-        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Bildirim yöneticinin ve resepsiyonun listesine düşer, oradan teknik servise iletilir. Çözülene kadar listeden düşmez.</p>
+        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Temizlikte bulunan arıza doğrudan teknik servise, diğer bildirimler yöneticiye ve resepsiyona düşer. İş kapanana kadar listeden düşmez.</p>
       </li>
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Misafir resepsiyonu arar, havlu ister. İstek telefonla aktarılır; kimin götüreceği belli olmaz, misafir yeniden arar.</p>
@@ -302,7 +302,7 @@
       </li>
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Resepsiyon odanın hazır olup olmadığını telefonla sorar; misafir lobide bekler.</p>
-        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Görevli tek dokunuşla tamamlar, oda satışa açılır. Resepsiyon hazır odayı ön büro ekranında sormadan görür.</p>
+        <p class="sorun-sonra"><span class="sorun-etiket">OtelDijital ile</span>Görevli <b>Temizlik tamamlandı</b>'ya dokunur, oda satışa açılır. Resepsiyon hazır odayı ön büro ekranında sormadan görür.</p>
       </li>
       <li class="sorun">
         <p class="sorun-once"><span class="sorun-etiket">Bugün</span>Müdür sabah tek tek arayıp "her şey yolunda mı?" diye sorar. Cevaplar iyi niyetlidir, ölçülemez.</p>
@@ -321,7 +321,7 @@
     <h2>Bir iş doğar, sahibini bulur, kapanır.</h2>
     <p class="bolum-giris">
       Otelde en pahalı şey, kimsenin üstlenmediği iştir. OtelDijital her işi dört adımda yürütür;
-      hiçbir adım atlanamaz, hiçbiri sessizce kaybolmaz.
+      hiçbiri sessizce kaybolmaz.
     </p>
 
     <ol class="alanlar alanlar--dort">
@@ -329,14 +329,14 @@
         <span class="alan-no">01</span>
         <div>
           <h3>Bildir</h3>
-          <p>Görevli kapıdaki QR etiketi okutur ya da kendi ekranından "Sorun Bildir"e dokunur; kısa bir not yazar.</p>
+          <p>Görevli temizlerken "Teknik servise ilet"e, başka durumda "Sorun Bildir"e dokunur; kısa bir not yazar.</p>
         </div>
       </li>
       <li class="alan-ozet">
         <span class="alan-no">02</span>
         <div>
           <h3>İlet</h3>
-          <p>Bildirim yöneticiye ve resepsiyona düşer; işi yapacak kişiyi seçip iletirler. Süre o an işlemeye başlar.</p>
+          <p>Temizlikte bulunan arıza doğrudan teknik servise gider. Diğerlerini yönetici ya da resepsiyon iletir. Süre o an başlar.</p>
         </div>
       </li>
       <li class="alan-ozet">
@@ -397,7 +397,7 @@
         </div>
         <div class="deger-yazi">
           <p>
-            Görevli temizliği bitirince tek düğmeye dokunur, oda satışa açılır.
+            Görevli QR'ı okutunca temizlik başlar, bitirince tek düğmeye dokunur; oda satışa açılır.
             <b>Odayı kimin, ne zaman temizlediği</b> oda sayfasında yazar; yönetici güne ve kişiye göre bakar.
           </p>
         </div>
@@ -431,14 +431,14 @@
         <span class="hizmet-no">01</span>
         <div>
           <h3>Personel öğrenebilir mi?</h3>
-          <p>Kat görevlisi yalnız kendi görevlerini görür. Her odada büyük düğmeler vardır: <b>Tamamlandı · Yapılamadı · Sorun Bildir</b>. Sorun bildirmek için türünü seçip kısa bir not yazması yeter.</p>
+          <p>Kat görevlisi kendi odalarını ve temizlik bekleyen ortak listeyi görür. Düğmeler büyüktür: <b>Temizliğe Başla</b>, sonra <b>Temizlik tamamlandı</b>. Kapıdaki QR'ı okutursa temizlik kendiliğinden başlar.</p>
         </div>
       </li>
       <li class="hizmet">
         <span class="hizmet-no">02</span>
         <div>
           <h3>Şifresini unutan personel ne yapar?</h3>
-          <p>Mail linki beklemez. Yönetici Personel ekranında <b>Parola ver</b>'e basar, yeni parolayı yazar ve kişiye söyler. Kişinin açık kalan oturumu da kapanır.</p>
+          <p>Mail linki beklemez. Yönetici Personel ekranında <b>Parolayı yenile</b>'ye basar; uygulama yeni parolayı üretir, yönetici kopyalayıp kişiye iletir. Kişinin açık kalan oturumu da kapanır.</p>
         </div>
       </li>
       <li class="hizmet">

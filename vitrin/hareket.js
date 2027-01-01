@@ -25,15 +25,16 @@
   // Her satır uygulamada gerçekten olan bir akıştır (otel-backend README). Uygulamada olmayan
   // bir şey (ör. misafir puanı, kilo farkı) buraya yazılmaz.
   var olaylar = [
-    { ikon: '🧹', kalin: 'Oda 204', kuyruk: ' temizlendi', kim: 'Ayşe · kat görevlisi', rozet: '✓ Satışa hazır', tur: 'tamam' },
-    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · acil', rozet: 'Resepsiyona düştü', tur: 'atandi' },
-    { ikon: '🛎️', kalin: 'Ek havlu', kuyruk: ' istendi', kim: 'Oda 212 · misafir isteği', rozet: 'Kat hizmetlerine düştü', tur: 'atandi' },
-    { ikon: '⏰', kalin: 'Musluk arızası', kuyruk: ' süresini aştı', kim: 'Oda 305 · 2 saat geçti', rozet: 'Yönetime bildirildi', tur: 'uyari' },
-    { ikon: '🔧', kalin: 'Klima arızası', kuyruk: ' iletildi', kim: 'Oda 118 · acil · 30 dk', rozet: 'Teknik servise iletildi', tur: 'atandi' },
-    { ikon: '🚐', kalin: 'Havalimanı transferi', kuyruk: ': misafir alındı', kim: 'Oda 402 · şoför Ali', rozet: '✓ Yolda', tur: 'tamam' },
-    { ikon: '🚫', kalin: 'Oda 307', kuyruk: ' temizlenemedi', kim: 'Rahatsız etmeyin işaretli', rozet: 'Yönetime bildirildi', tur: 'uyari' },
-    { ikon: '🔑', kalin: 'Yeni personel', kuyruk: ' eklendi', kim: 'Zeynep · resepsiyon', rozet: '✓ Tanımlandı', tur: 'tamam' },
-    { ikon: '🛏️', kalin: 'Oda 105', kuyruk: ' misafir girişi yapıldı', kim: 'Resepsiyon · 14:05', rozet: '✓ Dolu', tur: 'tamam' }
+    { ikon: 'supurge', kalin: 'Oda 204', kuyruk: ' temizlendi', kim: 'Ayşe · kat görevlisi', rozet: 'Satışa hazır', tur: 'tamam' },
+    { ikon: 'anahtar', kalin: 'Klima arızası', kuyruk: ' bildirildi', kim: 'Oda 118 · acil', rozet: 'Resepsiyona düştü', tur: 'atandi' },
+    { ikon: 'istek', kalin: 'Ek havlu', kuyruk: ' istendi', kim: 'Oda 212 · misafir isteği', rozet: 'Kat hizmetlerine düştü', tur: 'atandi' },
+    { ikon: 'saat', kalin: 'Musluk arızası', kuyruk: ' süresini aştı', kim: 'Oda 305 · 2 saat geçti', rozet: 'Yönetime bildirildi', tur: 'uyari' },
+    { ikon: 'anahtar', kalin: 'Klima arızası', kuyruk: ' iletildi', kim: 'Oda 118 · acil · 30 dk', rozet: 'Teknik serviste', tur: 'atandi' },
+    { ikon: 'arac', kalin: 'Havalimanı transferi', kuyruk: ': misafir alındı', kim: 'Oda 402 · şoför Ali', rozet: 'Yolda', tur: 'tamam' },
+    { ikon: 'uyari', kalin: 'Oda 307', kuyruk: ' temizlenemedi', kim: 'Misafir odada', rozet: 'Yönetime bildirildi', tur: 'uyari' },
+    { ikon: 'kisi', kalin: 'Yeni personel', kuyruk: ' eklendi', kim: 'Zeynep · resepsiyon', rozet: 'Tanımlandı', tur: 'tamam' },
+    { ikon: 'anahtar', kalin: 'Duş arızası', kuyruk: ' temizlikte bulundu', kim: 'Oda 210 · Ayşe', rozet: 'Teknik servise iletildi', tur: 'atandi' },
+    { ikon: 'yatak', kalin: 'Oda 105', kuyruk: ' misafir girişi yapıldı', kim: 'Resepsiyon · 14:05', rozet: 'Dolu', tur: 'tamam' }
   ];
 
   var sira = 0;
@@ -46,7 +47,14 @@
     var ikon = document.createElement('span');
     ikon.className = 'olay-ikon';
     ikon.setAttribute('aria-hidden', 'true');
-    ikon.textContent = olay.ikon;
+    // Simge dosyadan gelir (simgeler.svg); uygulamadaki çizimin aynısıdır.
+    var SVG = 'http://www.w3.org/2000/svg';
+    var cizim = document.createElementNS(SVG, 'svg');
+    cizim.setAttribute('class', 'simge');
+    var kullan = document.createElementNS(SVG, 'use');
+    kullan.setAttribute('href', '/simgeler.svg#' + olay.ikon);
+    cizim.appendChild(kullan);
+    ikon.appendChild(cizim);
 
     var metin = document.createElement('span');
     metin.className = 'olay-metin';

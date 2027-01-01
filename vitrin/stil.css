@@ -1,5 +1,6 @@
 /* OtelDijital — vitrin sayfaları (beş sayfa, tek stil dosyası)
    Görsel dil: "Sakin Lüks" — AYDINLIK PREMIUM TEMA. Tek kaynak: DESIGN_SYSTEM.md
+   Renkler 2027-01-01'den beri uygulamayla aynıdır (docs/decisions/031). --sampanya artık altın, --bronz altın yazıdır.
    Kararlar: docs/decisions/007-sakin-luks-gorsel-dili.md · 008-vitrin-sayfa-mimarisi.md
              · 009-aydinlik-premium-tema.md (koyu temadan aydınlığa geçiş, 2026-09-21)
 
@@ -7,17 +8,17 @@
    Beşi de bu tek dosyayı kullanır; her sayfa yalnızca kendi bölümlerinin sınıflarını çağırır.
 
    Sayfa bir lüks otelin AYDINLIK lobisi gibidir: krem, mat, sessiz, ferah.
-     ~%70  KAŞMİR     — zemin ve boşluk. Sayfanın gövdesi (#f9f8f6).
-     ~%15  ANTRASİT   — yazı ve başlık (#1c1c1a); saf siyah yoktur.
-     ~%10  GRİ        — alt metin (#5e5e5b).
-      ≤%5  ŞAMPANYA/BRONZ — yalnızca eylem ve vurgu: ana düğme, üst başlık (kicker), tek kelime.
+     ~%70  KREM       — zemin ve boşluk. Sayfanın gövdesi (#efebe2, uygulamanın zemini).
+     ~%15  ANTRASİT   — yazı ve başlık (#1c1917); saf siyah yoktur.
+     ~%10  GRİ        — alt metin (#5c554b).
+      ≤%5  ALTIN — yalnızca eylem ve vurgu: ana düğme, üst başlık (kicker), tek kelime.
    Zeytin, tek bir yerde kalır: iletişim bloğu (yumuşak adaçayı).
    Yüzey: 1 px açık gri çizgi, küçük köşe, gölge yok (telefon hariç), cam/blur yok, hap düğme yok.
    Yazı: başlık Cormorant Garamond (serif, 400), gövde Inter — ikisi de kendi alan adımızdan
    (aşağıdaki @font-face bloklarına bakın). Veri yazısı cihazın kendi monospace yazısıdır.
 
    ŞAMPANYA İLE BRONZ NEDEN İKİ AYRI RENK?
-   Aydınlık zeminde açık şampanya (#c3a77d) bir YAZI rengi olarak okunmaz (kontrast ~1,9:1).
+   Aydınlık zeminde altın (#c39336) bir YAZI rengi olarak okunmaz (kontrast ~1,9:1).
    Bu yüzden ikiye ayrıldı ve kural basittir:
      · --sampanya → DOLGU: ana düğmenin zemini, odak halkası, dolu çubuk.
      · --bronz    → YAZI ve İNCE ÇİZGİ: üst başlık (kicker), numara, vurgulu kelime, kenarlık.
@@ -96,30 +97,38 @@
 
 :root {
   /* Palet (DESIGN_SYSTEM.md · 3.2) — başka renk eklenmez */
-  --kasmir-0:   #ffffff;      /* en açık yüzey: kart, telefon ekranı, form alanı */
-  --kasmir-50:  #f9f8f6;      /* ANA ZEMİN: sayfanın gövdesi, üst çubuk, hero */
-  --kasmir-100: #f2f0ec;      /* hafif gömülü yüzey: alt bölüm, pano özeti, ikon zemini */
-  --kasmir-200: #e6e4e0;      /* çizgi ve kenarlık; boş çubuk izleri */
-  --kasmir-300: #d6d3cc;      /* koyu çizgi: hover ve vurgulu kenar */
+  --kasmir-0:   #f9f7f3;      /* en açık yüzey: kart, telefon ekranı, form alanı */
+  --kasmir-50:  #efebe2;      /* ANA ZEMİN: sayfanın gövdesi, üst çubuk, hero */
+  --kasmir-100: #ebe6db;      /* hafif gömülü yüzey: alt bölüm, pano özeti, ikon zemini */
+  --kasmir-200: #ddd6c7;      /* çizgi ve kenarlık; boş çubuk izleri */
+  --kasmir-300: #c9bfab;      /* koyu çizgi: hover ve vurgulu kenar */
 
-  --zeytin-50:  #e9ece3;      /* iletişim bloğu — sayfanın tek renkli alanı */
-  --zeytin-200: #cfd6c6;      /* zeytin bloğun içindeki çizgi */
+  --zeytin-50:  #e2ece7;      /* iletişim bloğu — sayfanın tek renkli alanı */
+  --zeytin-200: #c2d3ca;      /* zeytin bloğun içindeki çizgi */
 
-  --antrasit:   #1c1c1a;      /* ana metin ve başlıklar; şampanya düğmenin üstündeki yazı */
-  --gri:        #5e5e5b;      /* alt metin */
-  --gri-soluk:  #6b6966;      /* dipnot ve mono etiket — WCAG için koyulaştırıldı (denetim · Madde 10b) */
+  --antrasit:   #1c1917;      /* ana metin ve başlıklar; şampanya düğmenin üstündeki yazı */
+  --gri:        #5c554b;      /* alt metin */
+  --gri-soluk:  #625c52;      /* dipnot ve mono etiket — WCAG için koyulaştırıldı (denetim · Madde 10b) */
 
-  --sampanya:   #c3a77d;      /* DOLGU vurgusu */
-  --bronz:      #816335;      /* YAZI ve ince çizgi vurgusu — WCAG için koyulaştırıldı (denetim · Madde 10b) */
+  --sampanya:   #c39336;      /* DOLGU vurgusu */
+  --bronz:      #85601a;      /* YAZI ve ince çizgi vurgusu — WCAG için koyulaştırıldı (denetim · Madde 10b) */
 
   /* Durum renkleri aydınlık zemine göre koyulaştırıldı; hepsi mat ve kısık kalır */
-  --durum-iyi:    #4f7343;
-  --durum-dikkat: #8f6415;
-  --durum-sorun:  #a03a30;
+  --durum-iyi:    #14392b;
+  --durum-dikkat: #85601a;
+  --durum-sorun:  #7a2e35;
 
   /* Cihaz: telefon maketinin çerçevesi. Sayfa yüzeyi değil, bir NESNEDİR; o yüzden koyu kalır
      ve içindeki aydınlık ekran öne çıkar (docs/decisions/009 · "telefon neden koyu?"). */
-  --cihaz: #23231f;
+  --cihaz: #14392b;
+
+  /* Uygulamadaki karşılıkları (otel-backend public/styles.css): marka yeşili, altın simge, rozet zeminleri */
+  --marka: #14392b;
+  --marka-yazi: #f9f7f3;
+  --altin-ikon: #9e7220;
+  --iyi-zemin: #e2ece7;
+  --dikkat-zemin: #f3ead6;
+  --sorun-zemin: #f2e4e5;
 
   /* Eski adlar → yeni değerler */
   --zemin: var(--kasmir-50);
@@ -132,8 +141,8 @@
   --metin-cok-soluk: var(--gri-soluk);
 
   /* Köşeler: sayfa parçaları küçük; telefon ve uygulama kesitleri uygulamanın kendisi gibi */
-  --kose: 4px;                 /* kart */
-  --kose-kucuk: 2px;           /* düğme, form alanı */
+  --kose: 12px;                /* kart */
+  --kose-kucuk: 8px;           /* düğme, form alanı */
   --kose-uyg: 12px;            /* uygulamadan kesit (mini kart, düğme taklidi) */
   --kose-dev: 36px;            /* telefon çerçevesi */
 
@@ -174,6 +183,9 @@ body {
   padding-inline: 32px;
 }
 
+/* Simge: uygulamadaki çizimlerin aynısı (simgeler.svg). Rengi yazıdan gelir. */
+.simge { width: 1.25em; height: 1.25em; flex: none; fill: currentColor; }
+
 /* ---------- Yazı ---------- */
 h1, h2, h3, .kumanda-kart-sayi, .halka-sayi, .sifre-sayi, .plan-fiyat {
   font-variant-numeric: lining-nums;
@@ -213,7 +225,7 @@ a { color: inherit; }
   top: 12px;
   z-index: 50;
   background: var(--sampanya);
-  color: var(--antrasit);
+  color: var(--marka);
   padding: 10px 16px;
   border-radius: var(--kose-kucuk);
   text-decoration: none;
@@ -345,11 +357,11 @@ a { color: inherit; }
 
 .dugme--dev {
   background: var(--sampanya);
-  color: var(--antrasit);
+  color: var(--marka);
   min-height: 52px;
   padding: 0 28px;
 }
-.dugme--dev:hover { background: var(--bronz); color: var(--kasmir-0); }
+.dugme--dev:hover { background: var(--marka); color: var(--marka-yazi); }
 
 /* Üst çubuktaki düğme ikincil türdür: çubuk yapışkan olduğu için sayfadaki ana düğmelerle hep aynı
    görünür alanda durur; dolu olsaydı ekranda iki şampanya olurdu (§3.3). */
@@ -361,7 +373,7 @@ a { color: inherit; }
   padding: 0 20px;
   flex: none;
 }
-.dugme--ince:hover { background: rgba(138, 109, 59, 0.07); }
+.dugme--ince:hover { background: rgba(195, 147, 54, 0.10); }
 
 .dugme--sessiz {
   background: transparent;
@@ -370,7 +382,7 @@ a { color: inherit; }
   min-height: 52px;
   padding: 0 28px;
 }
-.dugme--sessiz:hover { background: rgba(138, 109, 59, 0.07); }
+.dugme--sessiz:hover { background: rgba(195, 147, 54, 0.10); }
 
 /* Düğme metni tek parça durur: "30 Gün" öneki ile devamı AYNI esnek öğenin içindedir.
    Ayrı öğe olsalardı aralarına düğmenin 10 px'lik boşluğu girer ve "30 GÜN  ÜCRETSİZ DENE"
@@ -479,7 +491,7 @@ a { color: inherit; }
   border-radius: var(--kose-dev);
   padding: 10px;
   /* Sayfadaki tek gölge: telefon masada durur */
-  box-shadow: 0 28px 64px rgba(28, 28, 26, 0.13);
+  box-shadow: 0 28px 64px rgba(20, 57, 43, 0.13);
 }
 
 .telefon-ic {
@@ -488,14 +500,8 @@ a { color: inherit; }
   overflow: hidden;
 }
 
-/* Uygulama ekranındaki emoji ikonlar tek renge çekilir: renkli ikon lobiye yakışmaz.
-   NOT: Bu kural eskiden yanlışlıkla ikiye bölünmüştü — yorum .olay-ikon'un başına yapışmış,
-   süzgeç yalnızca .mini-ikon'a uygulanıyordu. Koyu zeminde fark edilmiyordu; aydınlık ekranda
-   renkli emoji göze battığı için ikisi yeniden birleştirildi. */
 .olay-ikon,
-.mini-ikon {
-  filter: grayscale(1) sepia(0.22) brightness(0.95);
-}
+.mini-ikon { color: var(--altin-ikon); }
 
 /* Satır başındaki kısa etiket: oda numarası, saat ya da adım adı */
 .mini-oda {
@@ -589,9 +595,9 @@ a { color: inherit; }
   color: var(--metin-soluk);
   white-space: nowrap;
 }
-.rozet--tamam  { color: var(--durum-iyi);    border-color: rgba(79, 115, 67, 0.35); }
+.rozet--tamam  { color: var(--durum-iyi); background: var(--iyi-zemin);    border-color: rgba(20, 57, 43, 0.30); }
 .rozet--atandi { color: var(--metin-soluk);          border-color: var(--cizgi-koyu); }
-.rozet--uyari  { color: var(--durum-dikkat); border-color: rgba(143, 100, 21, 0.32); }
+.rozet--uyari  { color: var(--durum-dikkat); background: var(--dikkat-zemin); border-color: rgba(133, 96, 26, 0.35); }
 
 /* Yeni düşen satır: yumuşak giriş */
 .olay--yeni { animation: dus var(--sure) var(--gecis) both; }
@@ -611,7 +617,7 @@ a { color: inherit; }
   background: var(--kasmir-0);
   border: 1px solid var(--cizgi);
   /* Koyu telefonun üstünde duruyor: ayrılsın diye sayfanın ikinci ve son yumuşak gölgesi */
-  box-shadow: 0 14px 30px rgba(28, 28, 26, 0.14);
+  box-shadow: 0 14px 30px rgba(20, 57, 43, 0.14);
   border-radius: var(--kose);
 }
 
@@ -853,7 +859,8 @@ a { color: inherit; }
   font-weight: 500;
   color: var(--metin-soluk);
 }
-.mini-buton--yesil { border-color: rgba(79, 115, 67, 0.40); color: var(--durum-iyi); }
+/* Uygulamadaki ana düğme: altın dolgu, yeşil yazı */
+.mini-buton--ana { background: var(--sampanya); border-color: var(--sampanya); color: var(--marka); }
 .mini-buton--secili { border-color: var(--bronz); color: var(--metin); }
 
 .mini-satir {
@@ -890,8 +897,8 @@ a { color: inherit; }
   color: var(--metin-soluk);
   white-space: nowrap;
 }
-.mini-rozet--sari  { color: var(--durum-dikkat); border-color: rgba(143, 100, 21, 0.32); }
-.mini-rozet--yesil { color: var(--durum-iyi);    border-color: rgba(79, 115, 67, 0.35); }
+.mini-rozet--sari  { color: var(--durum-dikkat); background: var(--dikkat-zemin); border-color: rgba(133, 96, 26, 0.35); }
+.mini-rozet--yesil { color: var(--durum-iyi); background: var(--iyi-zemin);    border-color: rgba(20, 57, 43, 0.30); }
 
 /* ---------- Kim ne yapar: personel ve müdür yan yana ---------- */
 /* İki sütun, iki yüz. Kart değil; her sütun kendi başına bir sayfa parçası gibi durur.
@@ -985,9 +992,9 @@ a { color: inherit; }
   transition: border-color 300ms var(--gecis), background 300ms var(--gecis);
 }
 .kesif-dugme:hover { border-color: var(--cizgi-koyu); }
-.kesif-dugme[aria-pressed="true"] {
+.kesif-dugme[aria-selected="true"] {
   border-color: var(--bronz);
-  background: rgba(195, 167, 125, 0.16);
+  background: rgba(195, 147, 54, 0.14);
 }
 
 /* Düğmede ikon yoktur (§7.1); sayfanın geri kalanı gibi numara */
@@ -1022,7 +1029,7 @@ a { color: inherit; }
   font-weight: 500;
   color: var(--metin-soluk);
 }
-.ekran-buton--ana { border-color: rgba(79, 115, 67, 0.45); color: var(--durum-iyi); }
+.ekran-buton--ana { background: var(--sampanya); border-color: var(--sampanya); color: var(--marka); }
 
 .ekran-alarm {
   display: flex;
@@ -1030,12 +1037,12 @@ a { color: inherit; }
   gap: 10px;
   padding: 14px 16px;
   border-radius: 8px;
-  border: 1px solid rgba(160, 58, 48, 0.32);
+  border: 1px solid rgba(122, 46, 53, 0.35);
   color: var(--durum-sorun);
   font-weight: 500;
   font-size: 0.9rem;
 }
-.ekran-alarm--sakin { border-color: rgba(79, 115, 67, 0.35); color: var(--durum-iyi); }
+.ekran-alarm--sakin { background: var(--iyi-zemin); border-color: rgba(20, 57, 43, 0.30); color: var(--durum-iyi); }
 
 .ekran-not {
   padding: 0 16px 16px;
@@ -1782,7 +1789,7 @@ button.dugme { font: inherit; font-size: 0.8125rem; letter-spacing: 0.12em; text
   font-size: 0.875rem;
   color: var(--durum-sorun);
   padding: 12px 16px;
-  border: 1px solid rgba(160, 58, 48, 0.32);
+  border: 1px solid rgba(122, 46, 53, 0.35);
   border-radius: var(--kose-kucuk);
 }
 
@@ -2087,7 +2094,7 @@ button.dugme { font: inherit; font-size: 0.8125rem; letter-spacing: 0.12em; text
     background: var(--kasmir-0);
     border: 1px solid var(--cizgi);
     border-radius: var(--kose);
-    box-shadow: 0 16px 34px rgba(28, 28, 26, 0.14);
+    box-shadow: 0 16px 34px rgba(20, 57, 43, 0.14);
   }
   /* Telefon tek sütunda ortalanır, taşma biter. Kart da sütunun içinde kalır. */
   .gorsel { justify-self: center; margin-inline-end: 0; }

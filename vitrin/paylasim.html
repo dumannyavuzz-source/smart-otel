@@ -30,36 +30,36 @@
   html, body { width: 1200px; height: 630px; overflow: hidden; }
   body {
     font-family: "Inter", system-ui, sans-serif;
-    color: #1c1c1a;
-    background: #f9f8f6;
+    color: #1c1917;
+    background: #efebe2;
     position: relative;
     -webkit-font-smoothing: antialiased;
   }
   .sahne { position: relative; height: 100%; padding: 64px 72px; display: grid; grid-template-columns: 1fr 380px; gap: 40px; align-items: center; }
   .marka { position: absolute; top: 44px; left: 72px; display: flex; align-items: center; gap: 12px; font-weight: 500; font-size: 20px; letter-spacing: 0.08em; }
   .marka-isaret { width: 29px; height: 44px; background: url('logo.svg') center / contain no-repeat; }
-  .etiket { display: block; font-size: 13px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #8a6d3b; margin-bottom: 26px; }
+  .etiket { display: block; font-size: 13px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #85601a; margin-bottom: 26px; }
   h1 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 400; font-size: 68px; line-height: 1.04; letter-spacing: -0.01em; max-width: 640px; }
-  .vurgu { color: #8a6d3b; font-style: italic; }
-  .alt { margin-top: 26px; font-size: 21px; line-height: 1.55; color: #5e5e5b; max-width: 520px; }
-  .adres { position: absolute; bottom: 52px; left: 72px; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 14px; color: #757370; letter-spacing: 0.06em; }
+  .vurgu { color: #85601a; font-style: italic; }
+  .alt { margin-top: 26px; font-size: 21px; line-height: 1.55; color: #5c554b; max-width: 520px; }
+  .adres { position: absolute; bottom: 52px; left: 72px; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 14px; color: #625c52; letter-spacing: 0.06em; }
 
   /* Kodla çizilmiş telefon: sitedeki hero ile aynı dil */
-  .telefon { width: 340px; background: #23231f; border: 1px solid rgba(255,255,255,0.08); border-radius: 36px; padding: 10px; box-shadow: 0 28px 64px rgba(28,28,26,0.16); transform: rotate(-4deg); justify-self: end; }
-  .telefon-ic { background: #ffffff; border-radius: 28px; overflow: hidden; }
-  .ust { display: flex; align-items: center; gap: 10px; padding: 16px 16px 13px; border-bottom: 1px solid #e6e4e0; font-size: 14px; }
-  .nabiz { width: 7px; height: 7px; border-radius: 50%; background: #4f7343; }
+  .telefon { width: 340px; background: #14392b; border: 1px solid rgba(255,255,255,0.08); border-radius: 36px; padding: 10px; box-shadow: 0 28px 64px rgba(20,57,43,0.16); transform: rotate(-4deg); justify-self: end; }
+  .telefon-ic { background: #f9f7f3; border-radius: 28px; overflow: hidden; }
+  .ust { display: flex; align-items: center; gap: 10px; padding: 16px 16px 13px; border-bottom: 1px solid #ddd6c7; font-size: 14px; }
+  .nabiz { width: 7px; height: 7px; border-radius: 50%; background: #14392b; }
   .ust b { font-weight: 500; }
-  .ust span:last-child { margin-left: auto; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 12px; color: #757370; }
-  .olay { display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-bottom: 1px solid #e6e4e0; font-size: 14px; line-height: 1.35; color: #5e5e5b; }
-  .olay b { color: #1c1c1a; font-weight: 500; }
+  .ust span:last-child { margin-left: auto; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 12px; color: #625c52; }
+  .olay { display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-bottom: 1px solid #ddd6c7; font-size: 14px; line-height: 1.35; color: #5c554b; }
+  .olay b { color: #1c1917; font-weight: 500; }
   .olay:last-child { border-bottom: 0; }
-  .ikon { width: 34px; height: 34px; border-radius: 8px; background: #f2f0ec; display: grid; place-items: center; font-size: 15px; flex: none; filter: grayscale(1) sepia(0.22) brightness(0.95); }
+  .ikon { width: 34px; height: 34px; border-radius: 8px; background: #ebe6db; display: grid; place-items: center; font-size: 15px; flex: none; color: #9e7220; }
   .metin { display: flex; flex-direction: column; }
-  .metin small { color: #757370; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 11px; }
-  .rozet { margin-left: auto; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 10.5px; padding: 5px 8px; border-radius: 2px; border: 1px solid #e6e4e0; color: #5e5e5b; white-space: nowrap; }
-  .rozet--tamam { color: #4f7343; border-color: rgba(79, 115, 67, 0.35); }
-  .rozet--uyari { color: #8f6415; border-color: rgba(143, 100, 21, 0.32); }
+  .metin small { color: #625c52; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 11px; }
+  .rozet { margin-left: auto; font-family: ui-monospace, SFMono-Regular, "Cascadia Mono", Consolas, monospace; font-size: 10.5px; padding: 5px 8px; border-radius: 8px; border: 1px solid #ddd6c7; color: #5c554b; white-space: nowrap; }
+  .rozet--tamam { color: #14392b; border-color: rgba(20, 57, 43, 0.30); background: #e2ece7; }
+  .rozet--uyari { color: #85601a; border-color: rgba(133, 96, 26, 0.35); background: #f3ead6; }
 </style>
 </head>
 <body>
@@ -72,10 +72,10 @@
   </div>
   <div class="telefon"><div class="telefon-ic">
     <div class="ust"><span class="nabiz"></span><b>Canlı akış</b><span>Deniz Otel · 34 oda</span></div>
-    <div class="olay"><span class="ikon">🧹</span><span class="metin"><span><b>Oda 204</b> temizlendi</span><small>Ayşe · kat görevlisi</small></span><span class="rozet rozet--tamam">✓ Hazır</span></div>
-    <div class="olay"><span class="ikon">🔧</span><span class="metin"><span><b>Klima arızası</b> bildirildi</span><small>Oda 118 · acil</small></span><span class="rozet">Resepsiyona düştü</span></div>
-    <div class="olay"><span class="ikon">🚐</span><span class="metin"><span><b>Transfer:</b> misafir alındı</span><small>Oda 402 · şoför Ali</small></span><span class="rozet rozet--tamam">✓ Yolda</span></div>
-    <div class="olay"><span class="ikon">⏰</span><span class="metin"><span><b>Musluk arızası</b> süresini aştı</span><small>Oda 305 · 2 saat geçti</small></span><span class="rozet rozet--uyari">Yönetime bildirildi</span></div>
+    <div class="olay"><span class="ikon"><svg viewBox="0 0 256 256" width="19" height="19" fill="currentColor"><path d="M235.5,216.81c-22.56-11-35.5-34.58-35.5-64.8V134.73a15.94,15.94,0,0,0-10.09-14.87L165,110a8,8,0,0,1-4.48-10.34l21.32-53a28,28,0,0,0-16.1-37,28.14,28.14,0,0,0-35.82,16,.61.61,0,0,0,0,.12L108.9,79a8,8,0,0,1-10.37,4.49L73.11,73.14A15.89,15.89,0,0,0,55.74,76.8C34.68,98.45,24,123.75,24,152a111.45,111.45,0,0,0,31.18,77.53A8,8,0,0,0,61,232H232a8,8,0,0,0,3.5-15.19ZM67.14,88l25.41,10.3a24,24,0,0,0,31.23-13.45l21-53c2.56-6.11,9.47-9.27,15.43-7a12,12,0,0,1,6.88,15.92L145.69,93.76a24,24,0,0,0,13.43,31.14L184,134.73V152c0,.33,0,.66,0,1L55.77,101.71A108.84,108.84,0,0,1,67.14,88Zm48,128a87.53,87.53,0,0,1-24.34-42,8,8,0,0,0-15.49,4,105.16,105.16,0,0,0,18.36,38H64.44A95.54,95.54,0,0,1,40,152a85.9,85.9,0,0,1,7.73-36.29l137.8,55.12c3,18,10.56,33.48,21.89,45.16Z"/></svg></span><span class="metin"><span><b>Oda 204</b> temizlendi</span><small>Ayşe · kat görevlisi</small></span><span class="rozet rozet--tamam">Hazır</span></div>
+    <div class="olay"><span class="ikon"><svg viewBox="0 0 256 256" width="19" height="19" fill="currentColor"><path d="M226.76,69a8,8,0,0,0-12.84-2.88l-40.3,37.19-17.23-3.7-3.7-17.23,37.19-40.3A8,8,0,0,0,187,29.24,72,72,0,0,0,88,96,72.34,72.34,0,0,0,94,124.94L33.79,177c-.15.12-.29.26-.43.39a32,32,0,0,0,45.26,45.26c.13-.13.27-.28.39-.42L131.06,162A72,72,0,0,0,232,96,71.56,71.56,0,0,0,226.76,69ZM160,152a56.14,56.14,0,0,1-27.07-7,8,8,0,0,0-9.92,1.77L67.11,211.51a16,16,0,0,1-22.62-22.62L109.18,133a8,8,0,0,0,1.77-9.93,56,56,0,0,1,58.36-82.31l-31.2,33.81a8,8,0,0,0-1.94,7.1L141.83,108a8,8,0,0,0,6.14,6.14l26.35,5.66a8,8,0,0,0,7.1-1.94l33.81-31.2A56.06,56.06,0,0,1,160,152Z"/></svg></span><span class="metin"><span><b>Klima arızası</b> bildirildi</span><small>Oda 118 · acil</small></span><span class="rozet">Resepsiyona düştü</span></div>
+    <div class="olay"><span class="ikon"><svg viewBox="0 0 256 256" width="19" height="19" fill="currentColor"><path d="M254.07,106.79,208.53,53.73A16,16,0,0,0,196.26,48H32A16,16,0,0,0,16,64V176a16,16,0,0,0,16,16H49a32,32,0,0,0,62,0h50a32,32,0,0,0,62,0h17a16,16,0,0,0,16-16V112A8,8,0,0,0,254.07,106.79ZM230.59,104H176V64h20.26ZM104,104V64h56v40ZM88,64v40H32V64ZM80,200a16,16,0,1,1,16-16A16,16,0,0,1,80,200Zm112,0a16,16,0,1,1,16-16A16,16,0,0,1,192,200Zm31-24a32,32,0,0,0-62,0H111a32,32,0,0,0-62,0H32V120H240v56Z"/></svg></span><span class="metin"><span><b>Transfer:</b> misafir alındı</span><small>Oda 402 · şoför Ali</small></span><span class="rozet rozet--tamam">Yolda</span></div>
+    <div class="olay"><span class="ikon"><svg viewBox="0 0 256 256" width="19" height="19" fill="currentColor"><path d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm0,192a88,88,0,1,1,88-88A88.1,88.1,0,0,1,128,216Zm64-88a8,8,0,0,1-8,8H128a8,8,0,0,1-8-8V72a8,8,0,0,1,16,0v48h48A8,8,0,0,1,192,128Z"/></svg></span><span class="metin"><span><b>Musluk arızası</b> süresini aştı</span><small>Oda 305 · 2 saat geçti</small></span><span class="rozet rozet--uyari">Yönetime bildirildi</span></div>
   </div></div>
   <div class="adres">oteldijital.com</div>
 </div>

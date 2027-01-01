@@ -12,6 +12,10 @@
 > Bu belge "nasıl görünecek?" sorusunun tek cevabıdır. Vitrin ya da kapı ekranı yapan herkes (insan ya da ajan)
 > önce burayı okur. Buradaki ölçülerden sapmak için önce bu belge değişir, sonra kod.
 
+> **2027-01-01 değişikliği:** Renkler, köşe ölçüleri ve simgeler uygulamayla (otel-backend) aynı oldu. Aşağıdaki
+> renk değerleri ve emoji/ikon anlatımı eskidir; geçerli değerler `docs/decisions/031-uygulama-ile-ayni-renkler.md`
+> ve `vitrin/stil.css` içindedir. Yazı tipi, boşluk ve düzen kuralları sürer.
+
 ---
 
 ## 1. Tek cümleyle
