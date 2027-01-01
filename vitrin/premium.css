@@ -4,7 +4,6 @@
 .ust { background: #fbfaf7; }
 .ust-ic { min-height: 88px; }
 .marka { font-size: 1rem; }
-.marka-isaret { width: 10px; height: 10px; }
 .ust .dugme { background: var(--antrasit); border-color: var(--antrasit); color: #fff; }
 .ust .dugme:hover { background: var(--bronz); border-color: var(--bronz); color: #fff; }
 .sayfa-kahraman { max-width: 1920px; padding-block: clamp(64px, 7vw, 120px); }
